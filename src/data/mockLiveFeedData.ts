@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1795907467224-0",
+    "title": "Alcaraz seals Spain's return to Davis Cup final, where Italy awaits",
+    "summary": "Alcaraz seals Spain's return to Davis Cup final, where Italy awaits. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-28T17:00:59.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZW8wWVgtMzZSc3IzLVQzeUtaN19DMzNGdUVGV2pONDF4QzFCWFRYMkR4OWxweGt3anl6a05TejBFSDA4UjlSMzdnT1NMV0dnLVdXTDlsblFXa2h3UVZqX09KVTVmU09LVWt6UlI5c01OM2JpczEzZUQ5Z0pqMGVWWWdJNDE?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1795877436799-4",
     "title": "Alcaraz's path back to World No. 1: How the Spaniard can close the gap in 2027",
     "summary": "Alcaraz's path back to World No. 1: How the Spaniard can close the gap in 2027. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-13T16:48:21.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45YXdaWXQ1NGtPS0p1eENOVUN6YkpjTWI4NEZ3UkI3WmdCVGpaSXg4WlNDRTg3YnFnUF9zMkFkUGlPWnEybmxraFNaN2pHLVFNWklEdmVWcmNxeDRMVkFGQmxfQ25tYUp4QTN2alZUcnhhWWM4VWRUaA?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1794748482295-1",
-    "title": "Zverev meets debutant Jodar, Shelton & Fils clash on Day 1 in Turin",
-    "summary": "Zverev meets debutant Jodar, Shelton & Fils clash on Day 1 in Turin. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-14T20:08:37.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmJYUFhYQTdXeFFpdVNWZURCTFBVTl9pX3dhYzdjUllmUHJjbFYwSmJjaFVYOEI2eEJ5dE5jZDBwZEJobWpKWmN4YmVGeFA5MzdMNFBGS2tVOVBkZFBzUzVkTnFGNmMyY1FzOFZWZ015QTZBVmZtSlNrY3pycWxLcEN3SE1uaENTZzFwZ0VMd0FNQV9iekV5Vw?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
