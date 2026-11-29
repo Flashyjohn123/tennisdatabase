@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1795927981510-7",
+    "title": "Vonn, Becker, Duplantis send Sinner support following surgery",
+    "summary": "Vonn, Becker, Duplantis send Sinner support following surgery. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-25T12:17:17.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MZkxiQm1QckV0MUsyRjVnS1FmVkEtdFREVGpKRjJwQmFEcXRNQ0lNbmhST0pjVExfcE9HaTJMZGh0R0NIeGZoUWhvZHNEQTZSTWNJVmNlZjNWT3A1R19RWUpldnZ5VVRoOWRBZGtwRWl1NmZDdUZj?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1795907467224-0",
     "title": "Alcaraz seals Spain's return to Davis Cup final, where Italy awaits",
     "summary": "Alcaraz seals Spain's return to Davis Cup final, where Italy awaits. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-14T12:13:36.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX29QWHFQS3FxNHdGTXQ4Uy1ZcGFKOTJ5eGhIVzBKbDh6dzdMMmNCaHo4R2RoSDZUcTl1WHdra3lnQ19TaUI3UjRxbE12SVNRSkNjSXE3Qk9oYWxtOUlHbFgtcEZOdmI4WlVvUUVtV1RRd3RFUUw4Q0s0ek5VU05OOEFpb1hNYWl0?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1794781234731-9",
-    "title": "Zverev chases Nitto ATP Finals hat-trick; Alcaraz seeks first title in Turin",
-    "summary": "Zverev chases Nitto ATP Finals hat-trick; Alcaraz seeks first title in Turin. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-13T16:48:21.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45YXdaWXQ1NGtPS0p1eENOVUN6YkpjTWI4NEZ3UkI3WmdCVGpaSXg4WlNDRTg3YnFnUF9zMkFkUGlPWnEybmxraFNaN2pHLVFNWklEdmVWcmNxeDRMVkFGQmxfQ25tYUp4QTN2alZUcnhhWWM4VWRUaA?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
