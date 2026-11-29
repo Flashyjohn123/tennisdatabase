@@ -4,6 +4,70 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1795995279358-3",
+    "title": "Rei Sakamoto's journey on the ATP Tour: Big ambitions, bigger personality | ATP Tour | Tennis",
+    "summary": "Rei Sakamoto's journey on the ATP Tour: Big ambitions, bigger personality | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-29T15:59:11.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ocVE3MnIySVBBd2wtcGRWZTRIb1RfWFQtZFN5S0c2WGZ2MlRZTFFxWmwxZGZEMXlQMnVtbFlQeGNCZDBnbGlUQmM0Q0xURkQzZVhGQ0oyaFJTUDZ0VXplSERQMlRGYmFCMndEa3RZWHg?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1795995279358-5",
+    "title": "Musetti & Vavassori beat Alcaraz & Granollers to win Davis Cup for Italy",
+    "summary": "Musetti & Vavassori beat Alcaraz & Granollers to win Davis Cup for Italy. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-29T22:07:30.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkamVGMUEzS2Vhd3ByVHBVbjlOOXdrajNSb3dfRVVETjdFRlBzdUhPYThJOGd2cUpnckE0d0hnd0dxYlZCT1dxSTVacXB0X2E1ckw3Sm9yUTMzTlpFR3Y2OFpoWlpfdGRqbnVKeGpaMDNDU25vbWZ0RTdhVE4?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1795995279358-6",
+    "title": "Alcaraz fires Spain to title-deciding doubles in Davis Cup vs. Italy",
+    "summary": "Alcaraz fires Spain to title-deciding doubles in Davis Cup vs. Italy. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-29T19:29:11.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTHJDbWdCNl9sRjhYR3hZY0tpNFpFZUFXVlAwdEh3elhBZ3NkZ1FxYnUzNU9XUVRuMGp2NDhNd05zajdERjRkVFIzSFF5TXVIeU12cDZfdlZERHZCblE2LWNXbFJocms3MHp4MXpMUG1KaTZhRHIyZWY2QmNjOTBNNGtB?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1795995279358-7",
+    "title": "Musetti fights in 3-hour epic, puts Italy on brink of historic Davis Cup title",
+    "summary": "Musetti fights in 3-hour epic, puts Italy on brink of historic Davis Cup title. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-29T17:44:51.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CbGlOU1JrZi1EWnNrR3NLSXhJTTc4eHN6eV9uelBBdUxORGdDS05CeWZESWdzNXJtZEZtbDc5aTFzQ1I4SDFiZnFlVDBrWHhJQ0dYaTV5bUVYUFRDQ2JEbnZEQ04yemVZNGpjOWlfM3VVbkkxaHg1RmUydy1qRU0?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1795963815891-4",
     "title": "Kouame: From Sarcelles to ‘the future of France’ & #NextGenATP history",
     "summary": "Kouame: From Sarcelles to ‘the future of France’ & #NextGenATP history. Full real-time coverage direct from ATP Tour.",
@@ -732,70 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-16T16:14:21.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FM2xPVXhTVDNtclpoNHdlalFJa3RzX3JQZlBoUnhKSnJXQTdaVENCc0Vsb1BEQXp0RDJ3VkR4WnJteGlURjQzZHFFYlUyQWNKUDd2SEI2bml2bW9wMUhYaDdaOHM2WWZfVDlpR3lmTQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1794928651875-4",
-    "title": "A different perspective: Szilveszter Makó reimagines Nitto ATP Finals stars",
-    "summary": "A different perspective: Szilveszter Makó reimagines Nitto ATP Finals stars. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-17T12:56:15.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSWNITVFfNzBmamlRcEpfQWQyNmNWbVhOVGVEVXBxVC1ZQlNzS0doelgyQk1ENWhHd3hvODZNcFA5VmlpWE9PMEJfM2pHSFMycW5yMXZ6R3BnYzdfWjNRZXlTZWpnbmtzVFRFbnEyZUNyYzRJWWl6N2RDeHdKdG5samJn?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1794928651875-5",
-    "title": "Fans enjoy Nitto ATP Finals Blue Carpet experience: 'It's a dream'",
-    "summary": "Fans enjoy Nitto ATP Finals Blue Carpet experience: 'It's a dream'. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-14T17:54:14.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ETmVIVXZ6UmtjcWdlc1g5SG5iaXBidllFekRtLWRUSnhlWHp1Nmlyb25Pay1TdndzY3E1Y2ZycjdLNVRkbEMtX2FQWEZVMmJhNVROTUdCN09nYThleHNwanFjNlJmb2Zqd1pB?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1794928651875-6",
-    "title": "Alcaraz dispatches Tiafoe for opening win in Turin",
-    "summary": "Alcaraz dispatches Tiafoe for opening win in Turin. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-16T15:00:26.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVFhEelp4SFlWcHZwYUpkb2NVdC1Ic1oyMC02LUVFeGFKc0NYZEhEVHpobE01QWRVWkJHN19YRXF4aDhMOWV1VXlKZlU2QVhqZ0NkQ01mQ0tWT0FGUHdzc2kzUExrR0RraV9RMG1IZHppUXFxMFlMc3J4QlBVcUpBTg?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1794878544001-9",
-    "title": "What were the Nitto ATP Finals results?",
-    "summary": "What were the Nitto ATP Finals results?. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-16T23:37:30.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pMnRNaHdpX1o4b3BFNGJvTDJHT2ExLWsyaV9GRWpKbWpxQWVtQmZIb0VKYzdBU3A4Wm5UVElhemswSXRiOFVlYUJ4S2NRZlNFU0p2cTlBOHpRM0E4M0k4bkF3MUExazg3QXBfbFFB?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
