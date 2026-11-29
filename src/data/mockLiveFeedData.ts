@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1795963815891-4",
+    "title": "Kouame: From Sarcelles to ‘the future of France’ & #NextGenATP history",
+    "summary": "Kouame: From Sarcelles to ‘the future of France’ & #NextGenATP history. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-27T16:05:39.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAySmpvOGZnb1VTMzFneXAwSGxEU3hGOG9MeXI4X1ZtTEo3NmxXM0EtQ0E1LTVvWVdYazVtcmtkOGlFUmc1c3pCcXdJd1YyT2Naa2Z5V2hINlVLUmNaOC1PeFF0ZDVpM2hqVUs1cHRR?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1795927981510-7",
     "title": "Vonn, Becker, Duplantis send Sinner support following surgery",
     "summary": "Vonn, Becker, Duplantis send Sinner support following surgery. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-16T23:37:30.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pMnRNaHdpX1o4b3BFNGJvTDJHT2ExLWsyaV9GRWpKbWpxQWVtQmZIb0VKYzdBU3A4Wm5UVElhemswSXRiOFVlYUJ4S2NRZlNFU0p2cTlBOHpRM0E4M0k4bkF3MUExazg3QXBfbFFB?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1794801931863-9",
-    "title": "Shanghai, Doha, Almaty named 2026 ATP Tournaments of the Year | ATP Tour | Tennis",
-    "summary": "Shanghai, Doha, Almaty named 2026 ATP Tournaments of the Year | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-14T12:13:36.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX29QWHFQS3FxNHdGTXQ4Uy1ZcGFKOTJ5eGhIVzBKbDh6dzdMMmNCaHo4R2RoSDZUcTl1WHdra3lnQ19TaUI3UjRxbE12SVNRSkNjSXE3Qk9oYWxtOUlHbFgtcEZOdmI4WlVvUUVtV1RRd3RFUUw4Q0s0ek5VU05OOEFpb1hNYWl0?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
