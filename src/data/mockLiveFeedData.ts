@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796016574417-6",
+    "title": "Musetti downs Mensik to move Italy closer to Davis Cup final",
+    "summary": "Musetti downs Mensik to move Italy closer to Davis Cup final. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-27T17:04:32.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YbU5CZmctVVBkVVM0ZUJTaXBTakhOSTV1TXVGTEVrWXJXME5EWjkwUjV1ODQtTXctQVJpMEdnQW9YN2ptSlY0TlBqQlZJcjlXQ3A2Qm5xdGZaWDNDemRvTm1ZRkRpMlNDNEhhXw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1795995279358-3",
     "title": "Rei Sakamoto's journey on the ATP Tour: Big ambitions, bigger personality | ATP Tour | Tennis",
     "summary": "Rei Sakamoto's journey on the ATP Tour: Big ambitions, bigger personality | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-16T19:56:45.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmc5Um5mVzZiclVEdldKRGFWM1dMTU9nbWhWQXFNSWlMcms2Zjc1VUtrVUdXS25JalA2d1RPcTY3SHlrcHViRVZNejdzNFhhalp3UlQxcVU1V0dkMmwyWTRhc3BVbmdzMlhVTndVOXZoNnA4TUZ2U2w4a21rSzVSQkQtUkUzUGE4eEVaSXBXaXZ4UQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1794928651875-3",
-    "title": "What is the Nitto ATP Finals schedule?",
-    "summary": "What is the Nitto ATP Finals schedule?. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-16T16:14:21.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FM2xPVXhTVDNtclpoNHdlalFJa3RzX3JQZlBoUnhKSnJXQTdaVENCc0Vsb1BEQXp0RDJ3VkR4WnJteGlURjQzZHFFYlUyQWNKUDd2SEI2bml2bW9wMUhYaDdaOHM2WWZfVDlpR3lmTQ?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
