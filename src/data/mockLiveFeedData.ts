@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796205210828-0",
+    "title": "Goffin runs blazing time in debut marathon following tennis retirement",
+    "summary": "Goffin runs blazing time in debut marathon following tennis retirement. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-01T01:14:14.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SenVyWS1YZ1dkTDlNaEo4N2kwUGRhZnI2TVFLZ2MwbjlZR0VzaFhLWTl6VHQxMjNqQS0xVi1GUjA2ZEFpaWdPR3NNdEZGelJHRDgwU2pXa0NVTU9HTlctSlNB?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796205210828-5",
+    "title": "2026 ATP Awards: The Nominees Are...",
+    "summary": "2026 ATP Awards: The Nominees Are.... Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-01T15:03:05.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4VF9qS2xSZlVoMzdrb00xUUhPQlFtczh3YVBaVHB6YmRpeUpZazR2NFdxT3pkMThqLUxrTUNuM3FGcXhPVlpEay1HeHQ2UU5BcHV2d1FhdVF2N3pNT3ZsQWVCbndnNGRWcnZWdGQ2WnVhQThTWGc?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796113152831-7",
     "title": "FITP’s grass-court ATP 250 tournament comes to H-FARM CAMPUS in 2028 | ATP Tour | Tennis",
     "summary": "FITP’s grass-court ATP 250 tournament comes to H-FARM CAMPUS in 2028 | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-18T00:03:04.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOFRsSWtIWGlPNzRhQWVHa3BQTmxOLTBmcjd4MGI0ZkpEMUwzYXBHUnVaRHA5QkQ1ZHdEZTVmb181QW53ejk1bWtUdFVyWnVudk53cGpIYkdDcHdCOFdvZTRfU2E2X2k4a0tzbFFuclVKOG15ck9HWFlQbEJOMWZCbm5n?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795013631932-5",
-    "title": "Infosys launches AI-powered live commentary",
-    "summary": "Infosys launches AI-powered live commentary. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-16T10:35:39.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFV2p1cHpsWTRxcmlkMXNEdnd6TzZ2R3JaQ3MwaHJtQjNWcDlSNk5BN2xncXZhZzdoZnVCYjZiNlNKWU9sSlJTdzBCeTd0WGRWYmNpdUhfQ2pMMWo1V2RZQW52MUU1eW0zNVVlaFhMVHNuOHkxdEdJdnY0bkI2LTA?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1794961086465-1",
-    "title": "Arevalo/Pavic produce flying finish to upset defending champs Heliovaara/Patten at Nitto ATP Finals",
-    "summary": "Arevalo/Pavic produce flying finish to upset defending champs Heliovaara/Patten at Nitto ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-17T12:31:19.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcXRHSDlvbkUwbWxhUG5Vc0hnWTdPTHZrOU5XX3RUX0o0dHh6bVdQWjVEZHd1WUZEV0dXamZsZWE3cFU1Tm1OXzVhRGhLeFlwSGhvMDNISlFHSzBHd3pyY3dIMXhzS0hxbHB1V002YlBmZGVldTRRMTZWLWRRUHkxUzdDNTRYV25QTjY0cHp6RmRtZ3lrZm5PVw?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
