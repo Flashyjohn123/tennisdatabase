@@ -3343,7 +3343,7 @@ export const RANKINGS_TOP_500_WTA: PlayerRankSummary[] = [
     "country": "GEO",
     "countryCode": "GEO",
     "flag": "🌐",
-    "age": 34,
+    "age": 35,
     "points": 411,
     "tournamentsPlayed": 31,
     "winPercentage": 72.5,
