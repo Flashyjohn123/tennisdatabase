@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796376381673-3",
+    "title": "Alcaraz 'hurt' by Davis Cup defeat, but ends 2026 season with this incredible feat...",
+    "summary": "Alcaraz 'hurt' by Davis Cup defeat, but ends 2026 season with this incredible feat.... Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-30T16:56:47.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84MEVQR3g1aUc5OTF0d0k2U3VtUzduRkdQb1E2NFJDdGc2OHl0LXhhWHNMSTVCNl9ITUl5em5zUFFINTNOU09ZVFZGb01JZER2RUZLd3lwcWE3aGxMME1Ua2VjVWpnaHM4eXRPNzNFbVVVN3dZeXl3MA?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796376381673-4",
+    "title": "Next Gen ATP Finals 2026: Draws, Dates, History & All You Need To Know",
+    "summary": "Next Gen ATP Finals 2026: Draws, Dates, History & All You Need To Know. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-02T18:23:37.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGVIb1NNQnp3b05UOHNpWTczUTMzUVVFQ3pzWjNwLVRvUHJYQ0YzOGF4blRBeVRDcjdkNVVMUTJiWTlPNDdZYmlFZUl5R2o4cTdGMGJXQVY1VFBfbzc3VFlObnJjZ3l0TGNPcFc4T3BJYkpvOEJZd1l6U0FSRHd2aEs4QTY?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796205210828-0",
     "title": "Goffin runs blazing time in debut marathon following tennis retirement",
     "summary": "Goffin runs blazing time in debut marathon following tennis retirement. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-18T20:51:28.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWtGNy1HRFptQnQwd1JJT3ZZeVZNU1ctVk1fdm1KeWVTN0FnS0Q3UHI3bDIzOGFEeGFQUVVHdVB0SDZfTzR1MW80RUtZbVM4SEVhVGpGbTRSemtPeFNoSGE0YUItNHNSeXJjSDB1R0VuZ2JHWVFqeE15SGNNdXFyaGQ0VldyQWU2RHUzbFY5VQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795013631932-0",
-    "title": "Fils off the mark in Turin! Frenchman outlasts Jodar for first win",
-    "summary": "Fils off the mark in Turin! Frenchman outlasts Jodar for first win. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-17T15:26:19.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aSFIzbWJfMDY2SWpZMEdiaTh0RjFLOXhjd2JNSXg5WmdZbmJUNjRxNFZPNkE2THJLMzJHSHpXa2xBTE9sZFNuRUUzSDRqalNPTnpreDFJNjVEaGhKcXZscEtMbDhfTmJsWTl2ajhFRWdwOXpjWE1PNnRqbXU?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795013631932-2",
-    "title": "Zverev shuts down Shelton to seal Nitto ATP Finals SF berth",
-    "summary": "Zverev shuts down Shelton to seal Nitto ATP Finals SF berth. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-18T00:03:04.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOFRsSWtIWGlPNzRhQWVHa3BQTmxOLTBmcjd4MGI0ZkpEMUwzYXBHUnVaRHA5QkQ1ZHdEZTVmb181QW53ejk1bWtUdFVyWnVudk53cGpIYkdDcHdCOFdvZTRfU2E2X2k4a0tzbFFuclVKOG15ck9HWFlQbEJOMWZCbm5n?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
