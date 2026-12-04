@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796414991282-0",
+    "title": "Federer & Nadal share a court ‘just like in the good old days’",
+    "summary": "Federer & Nadal share a court ‘just like in the good old days’. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-01T18:29:19.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iSWl6UDZnYl9YUW5YNGlrRkt4WVp0ZFdUTmVWMjVaR0hxNzZkTkZ3RUhFYXNycUpUNGVsZktkWGNSUVk5bHozOGFZTkViSGJiWVRXZ0FwVXlSemNMQXIyeTFLVFdDWGdRd011YXRuODJQVUhjTjdxX3ln?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796376381673-3",
     "title": "Alcaraz 'hurt' by Davis Cup defeat, but ends 2026 season with this incredible feat...",
     "summary": "Alcaraz 'hurt' by Davis Cup defeat, but ends 2026 season with this incredible feat.... Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-18T17:53:00.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbm5rVk5DckliU0lmVDlvSWR4Z2hsNVp3QVJRTmljeU41ZjlqbC1GSUNOdjF5RGdIZ1lRX2dabVVnQ0pVVHR2YkxrUWxxRzRfUWxaOVZpTTE1d3dEb1p1Zm1qV3VxSkEtNjE2RnVSa2h4RHBJZXlycGcySFpoaEdrQWVDR0cwNU0?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795045486304-9",
-    "title": "Alcaraz qualifies for SFs at Nitto ATP Finals",
-    "summary": "Alcaraz qualifies for SFs at Nitto ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-18T20:51:28.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWtGNy1HRFptQnQwd1JJT3ZZeVZNU1ctVk1fdm1KeWVTN0FnS0Q3UHI3bDIzOGFEeGFQUVVHdVB0SDZfTzR1MW80RUtZbVM4SEVhVGpGbTRSemtPeFNoSGE0YUItNHNSeXJjSDB1R0VuZ2JHWVFqeE15SGNNdXFyaGQ0VldyQWU2RHUzbFY5VQ?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
