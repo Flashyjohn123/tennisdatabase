@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796482723576-9",
+    "title": "News | ATP Tour | Tennis",
+    "summary": "News | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2020-04-30T07:55:47.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xdmxJQm4tcHR0THdjaWdxdkd2dThZcVpkLTR2UG5NZXpMY3llejBHZ3JQa0lEMlU4My1xcjFrWFRLU0Z4QTFmSjZjTXBrc0V0QzVtd0pEbXdJdHFOazl4Rw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796414991282-0",
     "title": "Federer & Nadal share a court ‘just like in the good old days’",
     "summary": "Federer & Nadal share a court ‘just like in the good old days’. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-18T17:56:27.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGZpZ25KcF9xTmlKYmU2U0JGQmROSTVKVl9BRHJYRERLRFBDVEREbXVXclh2MGkyVXlHY3lZaS1GWUFETUpsaU92ZlhpUnpVTTFkMVBzaDJ5a3BQQXMwbTFlbnEyRmp1bEhUcDI4VHEyQW5NdU1ud1Ewal94cDJzd0czalR5N3c?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795065606552-9",
-    "title": "Alcaraz eases past Medvedev, moves to brink of Turin SFs",
-    "summary": "Alcaraz eases past Medvedev, moves to brink of Turin SFs. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-18T17:53:00.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbm5rVk5DckliU0lmVDlvSWR4Z2hsNVp3QVJRTmljeU41ZjlqbC1GSUNOdjF5RGdIZ1lRX2dabVVnQ0pVVHR2YkxrUWxxRzRfUWxaOVZpTTE1d3dEb1p1Zm1qV3VxSkEtNjE2RnVSa2h4RHBJZXlycGcySFpoaEdrQWVDR0cwNU0?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
