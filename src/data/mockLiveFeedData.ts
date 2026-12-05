@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796514005339-4",
+    "title": "What are the rules & innovations for the 2026 Next Gen ATP Finals?",
+    "summary": "What are the rules & innovations for the 2026 Next Gen ATP Finals?. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-30T16:04:13.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mNUk2eEtNT0REMTkySkxtM2RUamhqNFQ5Q0dwMEw1bU1sQl9wenpFc0dnN1J4WTM1cDZPLUdWd0JkenZoZ3R1bUZoQm9tZlN0TEVEYXVMVnFPTUdrNUY2WUx1VEdPeEtaWThUVG1iWQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796482723576-9",
     "title": "News | ATP Tour | Tennis",
     "summary": "News | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-18T22:36:03.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkxTZVIzekY1MWtsTDRuaVh0eTY2b2ZLVUwxeWlDbFRTWDNGRmpfSVJ5QzAzelZkU1pIVWlHU0lzaXZxZDhfdXZfc1BTZHloZXh4R2ZOMk1KcmM2RS1HUlIzaGl6OTJxRkNsVnVrRDNHcmJfUEFLbHp3dV9lUW9acEkwR1U5WFFrVFZKeHNxQ0xHLURCbklr?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795100366774-9",
-    "title": "Alcaraz gives injury update at Nitto ATP Finals",
-    "summary": "Alcaraz gives injury update at Nitto ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-18T17:56:27.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGZpZ25KcF9xTmlKYmU2U0JGQmROSTVKVl9BRHJYRERLRFBDVEREbXVXclh2MGkyVXlHY3lZaS1GWUFETUpsaU92ZlhpUnpVTTFkMVBzaDJ5a3BQQXMwbTFlbnEyRmp1bEhUcDI4VHEyQW5NdU1ud1Ewal94cDJzd0czalR5N3c?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
