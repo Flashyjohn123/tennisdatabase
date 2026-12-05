@@ -7303,7 +7303,7 @@ export const RANKINGS_TOP_500_WTA: PlayerRankSummary[] = [
     "country": "China",
     "countryCode": "CHN",
     "flag": "🇨🇳",
-    "age": 22,
+    "age": 23,
     "points": 152,
     "tournamentsPlayed": 15,
     "winPercentage": 59,
