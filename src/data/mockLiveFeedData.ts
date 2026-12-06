@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796533610615-2",
+    "title": "How Blanch is making his own impression ahead of Next Gen ATP Finals debut",
+    "summary": "How Blanch is making his own impression ahead of Next Gen ATP Finals debut. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-02T19:59:35.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82eU1rMHNyOXA3aVJHU3MyemM0Q3ZrV1prWnU4QXZpXzBiZG5tZXlTajE2WWcxUWpLblpvNzczUnJJd2R6cnBER19xdC0wTUVMOC1qVEkyRDdMQ3ZKMDZQWHpBWk1CY2J6VXFURVBB?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796514005339-4",
     "title": "What are the rules & innovations for the 2026 Next Gen ATP Finals?",
     "summary": "What are the rules & innovations for the 2026 Next Gen ATP Finals?. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-19T12:24:10.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeHI1d3NkU1Q5M0FIMEpPdEJLNGsyREZJRU9HR2d3TGxkTUlsQ2VnN3BXMFFkZDZ4WndsWS16dlNDdkFzS2hsdzQ0UTBxOFh4bjdaM1c3RC1GU3l3V2tzVHppaGxvamdiMXdOTUhsaEZvanlSVWdiZU1Ua3ZyZnlFQ3gzZTJMaW5ZLTNHcHdVRQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795100366774-5",
-    "title": "What are the Nitto ATP Finals semi-final qualification scenarios?",
-    "summary": "What are the Nitto ATP Finals semi-final qualification scenarios?. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-18T22:36:03.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkxTZVIzekY1MWtsTDRuaVh0eTY2b2ZLVUwxeWlDbFRTWDNGRmpfSVJ5QzAzelZkU1pIVWlHU0lzaXZxZDhfdXZfc1BTZHloZXh4R2ZOMk1KcmM2RS1HUlIzaGl6OTJxRkNsVnVrRDNHcmJfUEFLbHp3dV9lUW9acEkwR1U5WFFrVFZKeHNxQ0xHLURCbklr?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
