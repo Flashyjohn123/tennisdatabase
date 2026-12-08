@@ -8239,7 +8239,7 @@ export const RANKINGS_TOP_500_WTA: PlayerRankSummary[] = [
     "country": "Argentina",
     "countryCode": "ARG",
     "flag": "🇦🇷",
-    "age": 20,
+    "age": 21,
     "points": 125,
     "tournamentsPlayed": 18,
     "winPercentage": 58,

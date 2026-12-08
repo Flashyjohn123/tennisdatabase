@@ -4,6 +4,70 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796721250782-0",
+    "title": "Nadal, Djokovic, Murray... Who would have qualified for a 2006 Next Gen ATP Finals?",
+    "summary": "Nadal, Djokovic, Murray... Who would have qualified for a 2006 Next Gen ATP Finals?. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-07T11:14:01.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTdmN2U2ZDRCWVJ5Uk5xYUJlamJIemZZRlE3NEdyR1BMWi01anlRRGF5aC14elV6WXhOSjhGTDRwYTNVR0JBeWRIOGpTS2tXdXNVZE5WeklqYWtnUDJHaGhuUHNyS281SDFHUmdDRGk5MG1KYjhhMXA3VEo5eWF1aFhFamxiX3JwX1R4eVpKTnV6WWNaSHZWSlE2Z0JwTFM3eUVEVQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796721250782-1",
+    "title": "Basile's Federer admiration: Childhood tears & a one-handed backhand",
+    "summary": "Basile's Federer admiration: Childhood tears & a one-handed backhand. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-06T16:13:55.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwcjB4Y2N4Ynd1eWw4YmhaUldPTGVjMVhQYzdKNXNLLVBpeUwtRWJzRE05YUtNS3ZMdzRkM2xPN3Eydi13bWYtOHBlRVI5cXJMSURmQVRUc0J2Q3dOSmo2anFMdzlvY2ljUzgyYWhBRGZwUGlEclhjTzZTNA?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796721250782-2",
+    "title": "What is the Next Gen ATP Finals draw?",
+    "summary": "What is the Next Gen ATP Finals draw?. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-07T11:10:56.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZT1dpQVBvU1JpQzJwa0RWZ1lrVVdrRThOMnZ6UlFvcGZwekhEa0JZTERVZ2E3eDRFcUlnQThpX0VPeUtQSEt5N0cxYUlwOWM2d0ZNYWpuaFhsWkZzNl9KbmgwLWRUVEc0Vnk4ejl3?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796721250782-6",
+    "title": "Kumstat, 19, keeps surprising himself in historic Challenger run",
+    "summary": "Kumstat, 19, keeps surprising himself in historic Challenger run. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-05T08:00:00.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ZWtHVnA3ZWtrYklFRVdlQWFEd1daaGJONnFNMXdlNHhuTjhNVDI3QmZMZ29ON0pIWFBYWFpjTkk1VXJtaFViZnJlQ1RVQnlvM1JMdnpIaGlUanZHcUExaXRaSVMyN2U4WjFueDdlMTE?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796533610615-2",
     "title": "How Blanch is making his own impression ahead of Next Gen ATP Finals debut",
     "summary": "How Blanch is making his own impression ahead of Next Gen ATP Finals debut. Full real-time coverage direct from ATP Tour.",
@@ -732,70 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-19T21:24:35.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVDdSRUpoWkc0VVhoNlA1Qml6THJDQ1VhLTRqMW1MMXR6Y3J3TG5NekRnckxhVHNFNW91Zmd4SVkwX2VaQWFjN0trN1NzV1ZZRER6dU9UZi03a3hkYW5LYlExU0VaV1RmNzdIR3d6Q0dQSUYxVnpsOHJ1X29hcUdiMUZ3?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795185737895-8",
-    "title": "ATP unveils next phase of OneVision with more than $350 million in player compensation & approval of ATP Ventures",
-    "summary": "ATP unveils next phase of OneVision with more than $350 million in player compensation & approval of ATP Ventures. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-20T10:04:50.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVBSZEhDVTlzS21obDQ4SVJQS25iMVo3WHY1cl9pR3ZkQ0VlSks2bVR0Q2owV3lvb1V2Y1NUVnNtMlBHbUZDcWFLMGt6SFQzYVgwbm5qR1ZEU2ZycC1ueWpCQXZrcHpMWC1CQlBGODNXUUk2VkVWYWRtQjRrVURSMHlWMUUyV0tV?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795185737895-9",
-    "title": "Medvedev, Tiafoe set for win-or-go-home clash; Alcaraz faces Cobolli",
-    "summary": "Medvedev, Tiafoe set for win-or-go-home clash; Alcaraz faces Cobolli. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-19T23:04:28.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTlphekhyTnh6NkJJN2NvZ0NwalItREpFeXpMSXBPSm1TMjZyaDFrakFscjVQeG01aWx1MC1Gem8wUFkxU1UyTl9lZmQtbnNQNzRBcjRuWW9BMXNYNVpUdlNoSnVwek40aV9yYTZ5N0pXZnFBUVA3ZmZ5cm5CMFJhZlpfcnF1ZTVaMk5Oa0lvdGxfYV9CYjNBRkNRUEVNUVNj?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795133145763-8",
-    "title": "Shelton faces Jodar, Zverev meets Fils on Day 5 as stars chase Turin SF spot",
-    "summary": "Shelton faces Jodar, Zverev meets Fils on Day 5 as stars chase Turin SF spot. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-18T22:11:28.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ3RQQzdULTBIRE55WUtMQnUtc3Awb1B3Rk94ck5YQnMxbUtGWEJ2RWZidHdfOVpzVWs1aERaZW1uYW1BdTlXM0g3WG9EZDdGMXZvWW85NUR6bnY1TlNza2lDOXhuai1hVmU5R055dGY1MXc5R3NscUlCRldkTUlSMlpEcTF2YUpGbGNCdHQ5S3JfWWJTVS1MSg?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795133145763-9",
-    "title": "Arevalo/Pavic maintain perfect record at Nitto ATP Finals",
-    "summary": "Arevalo/Pavic maintain perfect record at Nitto ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-19T12:24:10.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeHI1d3NkU1Q5M0FIMEpPdEJLNGsyREZJRU9HR2d3TGxkTUlsQ2VnN3BXMFFkZDZ4WndsWS16dlNDdkFzS2hsdzQ0UTBxOFh4bjdaM1c3RC1GU3l3V2tzVHppaGxvamdiMXdOTUhsaEZvanlSVWdiZU1Ua3ZyZnlFQ3gzZTJMaW5ZLTNHcHdVRQ?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
