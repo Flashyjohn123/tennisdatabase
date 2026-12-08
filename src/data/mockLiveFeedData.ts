@@ -4,6 +4,54 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796770380725-1",
+    "title": "Rottgering, 19, turns pro and immediately wins first Challenger title",
+    "summary": "Rottgering, 19, turns pro and immediately wins first Challenger title. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-08T02:40:05.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGFSWUVHeTd5cUFoOXlJYThjQ215a1RRWjVVNkoxYW9TMUpyaThPdU1xYTBzVWRMWG1zRy1zYWhZb1FxRFFzSEEyWWdJQjZZcFJ5ajdNaTJYeU5pQnd5ek5ROGQyX2JYdzZDQ3FKTTBURVpaS1J3V21NVlcyMmRfWFN3?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796770380725-6",
+    "title": "Landaluce taking Nadal's lessons into his own breakthrough: 'I want to do it now'",
+    "summary": "Landaluce taking Nadal's lessons into his own breakthrough: 'I want to do it now'. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-11-25T08:00:00.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ETzBGOS1nemxGWXQtTDRoNXo1MEZDZU5IejhXV3B0VnRBb3hsVFdfMzFqX1JHUnh5UkxRR2xZTVF3MTNqcGpSQXFUbkg5ZGNCY291YXBicldrdTB1NXJWSjF2cmxjNzdWWEtLZGY1RFNjZw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796770380725-7",
+    "title": "Lehecka reflects on Next Gen ATP Finals springboard: 'Like another universe'",
+    "summary": "Lehecka reflects on Next Gen ATP Finals springboard: 'Like another universe'. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-04T16:13:55.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zVEtZMGp1V0plOU9OMWhrNTRrcGV1czhVX2k5bjVzdF9wM1dGU2RaNnNtN1gzekFzcDlwOFNpdDJmaFVaYlhOLUxUQ3NBMmk2dFhzcVpQdF9QR19IWUVXSGpNRXl3cDBWcUJQWHRqb2gwMlBOZXdTMmh5NEQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796721250782-0",
     "title": "Nadal, Djokovic, Murray... Who would have qualified for a 2006 Next Gen ATP Finals?",
     "summary": "Nadal, Djokovic, Murray... Who would have qualified for a 2006 Next Gen ATP Finals?. Full real-time coverage direct from ATP Tour.",
@@ -748,54 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-20T21:54:50.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSUZEbjBQQTBPWUNmQTRGM2dHaGVCZTBqdVlGdXMyMi13RVQ3RlUtN21Ec2xLNjB1UnlpdEhRaHVLc19WMkxaY2h0ODRmcEUzY1F4eU1ZVGwwNmQzMlhrZnVVN3ViZXRNNkZiMlJ0VXhTeUNEMHlBdTVieWNoNzlKWUdYZ3JDclU?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795269478375-8",
-    "title": "What is the Nitto ATP Finals SF schedule?",
-    "summary": "What is the Nitto ATP Finals SF schedule?. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-20T08:00:00.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FM2xPVXhTVDNtclpoNHdlalFJa3RzX3JQZlBoUnhKSnJXQTdaVENCc0Vsb1BEQXp0RDJ3VkR4WnJteGlURjQzZHFFYlUyQWNKUDd2SEI2bml2bW9wMUhYaDdaOHM2WWZfVDlpR3lmTQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795237183254-8",
-    "title": "Medvedev sinks Tiafoe, books SF spot at Nitto ATP Finals",
-    "summary": "Medvedev sinks Tiafoe, books SF spot at Nitto ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-20T21:40:29.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUN5cWdjT3ctOUNnSWlTS2tqMGt3aTRSVU5nV2dnY2kzQkY5cnNVd0tjWHpXcEhHVktIbjBHemlYLS1QanN6cUJuNlRUZllaZWx3RkEwb3hWZkxVeGQ1MzR5SU5nS2c1UVVYb0FZWmgwT2xSOWRaVHF5cG5SaTZlQ0xB?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795185737895-0",
-    "title": "Shelton defeats Jodar, reaches Nitto ATP Finals SFs for the first time",
-    "summary": "Shelton defeats Jodar, reaches Nitto ATP Finals SFs for the first time. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-19T21:24:35.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVDdSRUpoWkc0VVhoNlA1Qml6THJDQ1VhLTRqMW1MMXR6Y3J3TG5NekRnckxhVHNFNW91Zmd4SVkwX2VaQWFjN0trN1NzV1ZZRER6dU9UZi03a3hkYW5LYlExU0VaV1RmNzdIR3d6Q0dQSUYxVnpsOHJ1X29hcUdiMUZ3?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
