@@ -4,6 +4,102 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796939008608-0",
+    "title": "Landaluce, Blanch impress in opening Next Gen wins",
+    "summary": "Landaluce, Blanch impress in opening Next Gen wins. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-10T00:07:46.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0NsVVlGLUNLazdNU1JoeXNFM2lnZ2xzNzl6bmlVUF9BdU80ZndQSi1wVlg3M1hjRmVvWUlXampWYjhLM3V3anhPa2UtMDNLSWlwUHZrcVFNMkUyazJOM1gxNW1YUkN6WThoMXVIT2t0QjQ2VWJYNXFWa2hDMGtGNXktazFncmtpcnVTNEtZQ2diZktkRWJkX0E2b3ZHSG9yd0E?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796939008608-1",
+    "title": "What were the Next Gen ATP Finals results?",
+    "summary": "What were the Next Gen ATP Finals results?. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-09T22:04:01.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nS1ZVa1pPZkxKU1JNcjgwaWRiRkZLd2NxMmFXRGlpWEhra3Vzb3liWXFJekdhaXpnMEJtdG5SSWFlWkI1bURnVjNCV1lIM1JBdW01VUh3Q0tsNFVQWjRTTGhZTzlMVnBnQzQxYzNEUlRsUQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796939008608-2",
+    "title": "17-year-old Kouame & top seed Landaluce headline Day 1 in Reggio Calabria",
+    "summary": "17-year-old Kouame & top seed Landaluce headline Day 1 in Reggio Calabria. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-08T18:03:20.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWNSdk9CSF92Yk91OXJpVnNuSG13MHRUSTRuYU1BTHBVV2c5T1QxdWU3X1NCZW9udEFVQ3dzaENpTTJYMlRiQ1hZVGdFTGw2VVBmb1AzQk9tVXJ1d3ZvSHE2WmVDVWlVN2daZlhaVzVjbDlSZnhNNHlLUWNPd1JNSXpfaTd3OUdRbHJZX2ZOUXV4V2lmR0Nmc25IdTBtN1VzcGwzRmdxSHY?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796939008608-5",
+    "title": "Landaluce, Kouame & #NextGenATP stars pose for official photo",
+    "summary": "Landaluce, Kouame & #NextGenATP stars pose for official photo. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-07T16:02:08.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEUHhISjY3UVRjWWtlWXEyQlN0emN0LUxOYzQ3eTRySC1WbWc1cjZTQ1BoeVFEMmpuc1V4TzJRUXJDaHFpaUp6X0FFTEVFOEtad00wWGdhQnJMbnl3LWlWSEpvWFVJdzR2U1hkOHRSQXdPZFF4TjFCMzkwcw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796939008608-6",
+    "title": "Zverev, Alcaraz headline Australian Open field; Who else is on the entry list?",
+    "summary": "Zverev, Alcaraz headline Australian Open field; Who else is on the entry list?. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-09T10:39:08.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45bTd1WjJqdWlGRFR5aGhMMmt2OS1sVjY2S01uLXpSYTNGbHdVU2hGTW1MVVBHRDJNRGt2N21LTGEtQ2VnSndEbjdfTG4yX2VEcm1rdlVyUGNETThqdUNwdXMwcWdncWRTYll6WWJXcFU?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796939008608-7",
+    "title": "Kumstat books SF spot at Next Gen ATP Finals",
+    "summary": "Kumstat books SF spot at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-10T16:07:06.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdEVJZlhfSjZOR191SkYyWVBXWE5RcVdaSDU2a1dyWTdSSG1ZaXluaUwxNHA5MlBqMUpHRVdnN1MtNy1wUGRTOHl2ZFhOTF9ORFphY2dSVWNmNnc2dG5Nd0VUeWxNQ2d6TWxJeG1wQzkycmpRaW1nZTNaTHV5eFVWcmVmN0lvWkVGdHJZR20zQXhwaWlEeDdNQzNWdVI?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796868141181-3",
     "title": "ATP Board agrees doubles reforms from 2028",
     "summary": "ATP Board agrees doubles reforms from 2028. Full real-time coverage direct from ATP Tour.",
@@ -700,102 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-23T14:23:05.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CUzcxTXI2amxHVnJUVFFkd09zajVlM3k4M2hobzB5dmxWWGFCT2RMWS1PSmZCbTI0eGVTejJsTW1KeC1zbGhfVm03Y3d4bHlXOEk0UldkWVlUamlQTXRlMU5felJsUXJSZm1naDV3enRxakJvakVjNm53?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795453137263-0",
-    "title": "Alcaraz ties Sinner in Big Titles battle with Nitto ATP Finals victory",
-    "summary": "Alcaraz ties Sinner in Big Titles battle with Nitto ATP Finals victory. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-22T19:19:52.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14YjQzSUdBWjNKS0NGLUVIWjJScXg2X0RUUG9iLUtWYVdIRVpFV0JRWkhBb0hJc0pHLXd1clZIa0dXOFpId1pfM1VPUHQzN2E4LWZKLXRPeEpfaTJIQkppcUVhdlR0M3lyY1NPcC1RVXlQOHByRkdKWGNIZGY?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795388521447-0",
-    "title": "Alcaraz dispatches Zverev, wins first Nitto ATP Finals crown",
-    "summary": "Alcaraz dispatches Zverev, wins first Nitto ATP Finals crown. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-22T21:41:06.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQWpNNjhWelI3bE90bWlnWW9peXZzNnRDQ2YwMXhzZzZpWnd0YWkwT05weXI4SlVUb1hlT0ZiUTFFdG1HeUJ5VGw4Y0VIYmhWX01ramtTVjM5b0p2TEV6Tk9RS29IRGNRS2liazRTV09HLWtlUTU0WHlHMzdWUzE2VA?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795388521447-3",
-    "title": "Zverev on Alcaraz: 'An absolute legend at only 23 years old!'",
-    "summary": "Zverev on Alcaraz: 'An absolute legend at only 23 years old!'. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-22T20:24:52.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdTFCcGl5V1BOQ05vZVYtX2QxOUZVUXdhRF9ZMHRFVk9nSzhyZ0dWVl9qeW5FQTlmWnhQMkg4d0xOMThCLUJ5YXhpSUhpSWc0VW0wOVFrbXAzc3dYRHhvTUxZdW03cFhwODZYd25CblBxU0lLMEt6UDFQTGdPaUlKeg?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795355482836-0",
-    "title": "Zverev downs Medvedev, sets Nitto ATP Finals title clash with Alcaraz",
-    "summary": "Zverev downs Medvedev, sets Nitto ATP Finals title clash with Alcaraz. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-22T00:19:51.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTYzZzIzQlVWZnpjODgyV21aMVd6WHdISGFFZ2lORDBXOEpMQlp2Q29vUDhUUTNZNnE3T1dNX3cybHJNUnItbmNCcHBvQlZISldNSXkwS3RybktNT2dGX3Nma3FRczdPay1wTEMwN1BrcXJaTlpTVlZISklPMXFEMlRRSXk?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795355482836-9",
-    "title": "Landaluce qualifies for 2nd Next Gen ATP Finals; Kouame makes historic debut",
-    "summary": "Landaluce qualifies for 2nd Next Gen ATP Finals; Kouame makes historic debut. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-21T12:19:51.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSHpRd3lDckNUcTdVeU00czJIb2FmblZSNk9ZSU1GR2lkWmFMQ1hBTm1kRVlTMUlmSm5NejA1N3dPeTNoUVpLNkRZYU51cU1IdW1mZVVUQklTWnlKbUpoM09FUHVKN3JmVlpWWGFHMXlvMFREM0lua05naVhYOGhEbVVnVHVVby1DdVBiY2wyOXQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795321435721-0",
-    "title": "Alcaraz, Medvedev & more: Miguel & Sesko learning from the best in Turin",
-    "summary": "Alcaraz, Medvedev & more: Miguel & Sesko learning from the best in Turin. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-20T18:34:50.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjBteW9XWl9HNGhLdklqLWdNb21sZm9Vbm1HMDMyY1J2OVZoWlJZOGJwb05DTXFkMDJoYWZRMEQtdU4zS1R0T2NqMVVENjhGZW03dVlRTV9zR0hhbTJpY2t1c3ljdnZYUF9rZlBVeXBVWDZRWnZuSTFtZ2hfSU1iOTViaEtIbldRTVdISQ?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
