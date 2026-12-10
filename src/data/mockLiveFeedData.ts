@@ -4,6 +4,70 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796868141181-3",
+    "title": "ATP Board agrees doubles reforms from 2028",
+    "summary": "ATP Board agrees doubles reforms from 2028. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-09T20:06:37.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKbDB3SnZSeXJKcmFGdnNtODIwTlhkVDdRUmlNdmkzZ0g1aFgzc0YxZEczWV90MlA5S0ZrZzlGWmQ5czhwWUlyc3FZTkN2S1JIQzdjWWV6TDFxLXFkaVNwZGNmZXRYLUNDcEhtQlhXRjdaY3VzRWc?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796868141181-4",
+    "title": "What is the Next Gen ATP Finals schedule?",
+    "summary": "What is the Next Gen ATP Finals schedule?. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-09T20:35:05.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CRV95NEp0MFJ0VlN4SVc1X2d0MWVfRUFualN3NkE5clpXbTF1UFRFUEo0aW43X3BJWk1Wc1BHWU9wME0tTWtUc3VkaWJ0ZTQ1SFJvWm5rTWhQbTFEdzJKOGZVNDMtTGdiQ2JXb0NvOGl1R1k?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796868141181-5",
+    "title": "Kumstat & Sakamoto set for blast-from-the-past reunion in Reggio Calabria",
+    "summary": "Kumstat & Sakamoto set for blast-from-the-past reunion in Reggio Calabria. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-09T14:03:20.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHlxWHlIQlZhMmt2cDJlLUFnR0NsV0RJMUFOYUxYMWNWMDNNQ1pUQWQ2OHZEOWJhWGx1YkVNdGl5SGJmY04yZkZZZkdjQzlFOVFCRjJ2bVk3R01Na2lLeTFHOElrWXFlVzF3Mi1mUGRXNTZFbVhuRzMtVGlzZmY3V21teXhWUG5k?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796868141181-6",
+    "title": "Kouame saves 8 MPs to earn thrilling win in Next Gen opener",
+    "summary": "Kouame saves 8 MPs to earn thrilling win in Next Gen opener. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-09T18:54:35.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUdtRmNkN0R5QXZkZ25EQXlpOXR6M1F0ZWZaQlJpaG1QYm52cmsyMWdndVI2bDZwWWVLNTMyQ1FhSmVkUGthcTN4U2tmaUdHMWVLZkM3dUFuUGpva3JDUS05cGpkNElyVTJWZl8tSEY2TlFZbkdVQ3dNVFRodWlaZktiWUgtY0t6cXB5TGtfVkN2dlFzMU1QUWZueTUyUQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796770380725-1",
     "title": "Rottgering, 19, turns pro and immediately wins first Challenger title",
     "summary": "Rottgering, 19, turns pro and immediately wins first Challenger title. Full real-time coverage direct from ATP Tour.",
@@ -732,70 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-20T18:34:50.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjBteW9XWl9HNGhLdklqLWdNb21sZm9Vbm1HMDMyY1J2OVZoWlJZOGJwb05DTXFkMDJoYWZRMEQtdU4zS1R0T2NqMVVENjhGZW03dVlRTV9zR0hhbTJpY2t1c3ljdnZYUF9rZlBVeXBVWDZRWnZuSTFtZ2hfSU1iOTViaEtIbldRTVdISQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795321435721-7",
-    "title": "Alcaraz survives Shelton to reach final of Nitto ATP Finals",
-    "summary": "Alcaraz survives Shelton to reach final of Nitto ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-21T16:51:46.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMWlCNk8xUEFEQUJpN0FCZ04zc3QzX2JiVy12X0MwMmJHTnpsX3MwZFUzcHVpWnhpZy1HTTh2ZHM5T1lZMFBUcVFINFIyM1gxYVo4SjdNUWV4ZGUxdW9RdF9EVjEtX3ZTVHg1ZjFNOXZ0MGNQekJZNHhwUzdTVElhZ2J4QTg?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795269478375-0",
-    "title": "Shelton advances to Nitto ATP Finals knockout rounds",
-    "summary": "Shelton advances to Nitto ATP Finals knockout rounds. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-19T21:01:07.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTTlNbTJXeDloMTJCZGdlYmF4QUszZDlHVFZtekFaMUppOUJ1a0Y0RGdtcGwyNWlBa0dSVnRPcnd6aWpDd0VpSmFEQjRqT29zcExUZTRxUTIzRlE3dnJuQjNodlg2NEpoM1NPektFZC1BRkN1MlBoREt1TXZYQVF2Y0xtM0Y?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795269478375-1",
-    "title": "Alcaraz reflects on past 24 hours after Nitto ATP Finals injury scare",
-    "summary": "Alcaraz reflects on past 24 hours after Nitto ATP Finals injury scare. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-20T15:59:50.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdWxmWGdFWWxNRW8xN2xCSEw0bmYtejN1dUlkT09qV1FEZ055eEhYUTBSUS1JMkVNekhBNXhBVVU5U0ljZUdhNG1maVgzMjRVUWtUNzNQM04xMERNUE1xNUlTamRjSTVoUklfNzNBQlZqSnBjVWFYOVRBYzZFUk9LY3d3MA?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795269478375-6",
-    "title": "Preview: Alcaraz & Shelton clash in Nitto ATP Finals SFs",
-    "summary": "Preview: Alcaraz & Shelton clash in Nitto ATP Finals SFs. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-20T21:54:50.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSUZEbjBQQTBPWUNmQTRGM2dHaGVCZTBqdVlGdXMyMi13RVQ3RlUtN21Ec2xLNjB1UnlpdEhRaHVLc19WMkxaY2h0ODRmcEUzY1F4eU1ZVGwwNmQzMlhrZnVVN3ViZXRNNkZiMlJ0VXhTeUNEMHlBdTVieWNoNzlKWUdYZ3JDclU?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
