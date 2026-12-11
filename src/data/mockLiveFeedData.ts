@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1796994111861-7",
+    "title": "Landaluce & Kouame seek SF qualification at Next Gen ATP Finals",
+    "summary": "Landaluce & Kouame seek SF qualification at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-09T23:25:57.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHhKWEkwWjBSVTYyZExzc3plMTREdEN6MVlJc3ExVnFxN0k0ZVpxQ0xyUmhYNmtVU3hGOGFLejU1dEpuU3dtOGNTVExmVmlMMWNvSy1PYmFPdjRhdHZLYjA0djVmSUN6R2FCSW44WW5COExiRnltcmJ1UU9Ta1BEV1dXcU9MYlN4c3lKekhRVHUyNVJRdG4yV2lYc2lyTk5TWk1tQw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1796994111861-8",
+    "title": "Landaluce marches past Blanch into semis at Next Gen ATP Finals",
+    "summary": "Landaluce marches past Blanch into semis at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-11T00:07:56.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVNkcVpWUVhmdzc2OC1HWUtoQ2tDZEJLYTEwOHNkY25VblBQR1BydUFsTFE2NDE3VVBFN083UU1MLUhvMHFpd1dSQ3MyZjBsNUNlZFFwa01kdUNWcUxSMVVjbXFkcUNfa2dvNVRHdjNVSlZxbGhuazk4MVlHcXB5NFlEYk03TGdxM182ZEhTbHlIMTV6SGYzX2RyQW9DRVNs?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796939008608-0",
     "title": "Landaluce, Blanch impress in opening Next Gen wins",
     "summary": "Landaluce, Blanch impress in opening Next Gen wins. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-22T01:39:51.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3B3U3lvX2FVV3h3V3NBWllRZkhKdmhiT2RsazJ1Y0w0NDFMNTRHSGkxVlltUTVnLUZtR3ZWLWt3TEFxaXd6RW8wck1YbG95YmVyXy1IZGhpbmtJZHJTQ1VEQzJmMllVZzRiNnVEdk84cWZFQTJuTUw4NHNmeHFvazJyZXlnX1o3alJrQkZSWUxHMkNzNTJialVGTVg2Z08y?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795538861187-8",
-    "title": "Cina & Basile set to lead Italian charge at Next Gen ATP Finals",
-    "summary": "Cina & Basile set to lead Italian charge at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-20T16:34:50.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHM2aC1LeDlUQjdydlVWU3JGUlYwVE1JRGQ0UTBPWkVGSmxHQnFqaGxtdW9pdFR5Z01YbTRYRFN2RFNOQnVBbmpONjJ3aUoyYkltSVFDU1ZySExJZi10Um5nYnFiaEFfV3VBS3hFWEFSZzRFOFF5OU9QbVFFT2huaQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795491631668-2",
-    "title": "Zverev claims year-end No. 1; Sinner, Alcaraz follow; Jodar finishes Top 10",
-    "summary": "Zverev claims year-end No. 1; Sinner, Alcaraz follow; Jodar finishes Top 10. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-23T14:23:05.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CUzcxTXI2amxHVnJUVFFkd09zajVlM3k4M2hobzB5dmxWWGFCT2RMWS1PSmZCbTI0eGVTejJsTW1KeC1zbGhfVm03Y3d4bHlXOEk0UldkWVlUamlQTXRlMU5felJsUXJSZm1naDV3enRxakJvakVjNm53?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
