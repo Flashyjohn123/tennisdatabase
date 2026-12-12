@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797066031393-5",
+    "title": "Kumstat makes Next Gen ATP Finals history",
+    "summary": "Kumstat makes Next Gen ATP Finals history. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-11T17:16:57.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ2RsTW9HQ0JVTkRzaFY1VXdFZlJJWFB3NzltWm5ldllfMGdRZjBhVkJQMHo0VUtrTFpUSjNMU3dqNDE4ek4xb0YtbUloTFpackE2a1BMemZkcFo4enlQUjJ3eDZoZ2thaVhHOFBnMTI1WkpWMzdYUmdPaTdlQVIyOW9OZGJlbUlPTHd4RzFnaVZlLXJlcXJ4U1F3?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797066031393-6",
+    "title": "Sakamoto downs Kouame, qualifies for SFs at Next Gen ATP Finals",
+    "summary": "Sakamoto downs Kouame, qualifies for SFs at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-11T18:59:51.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWgzTHNnUmg3VEg0YWpPY25TYVk3VVNwZ1hrVEYtdkhJX3VoM2dVVzdWWnNrblNJTWNLOEhjQ0VnYXVOVnRsbXRRRGoyODVfNG1pYWlZR3dpajhHczNEeTZwWXE1TFZCQkNFdVlBTlVzLW1QcHpsMWF3dVloQmJHVXFCc2o0UQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1796994111861-7",
     "title": "Landaluce & Kouame seek SF qualification at Next Gen ATP Finals",
     "summary": "Landaluce & Kouame seek SF qualification at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-22T15:41:34.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDdzR2NPdXMxbFBIbjFHaVhkTGdmdkJaeVRXa2tjX3ZHYVVYLWFReE15aXhueVZyNC1PaVFXbnFUd3lMb3lnYUtrQk1XSjA3cnNkX2R5dmxSMTJzMVhlSlFrZ1BVNnRxQ1Yza3NIUHF5MFFlUFltSFlZU1ZMbEt0RnBJTUNfT3pBcWt4eTNfVQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795571264514-3",
-    "title": "Arribage & Olivetti find more Match Tie-break magic, win Nitto ATP Finals",
-    "summary": "Arribage & Olivetti find more Match Tie-break magic, win Nitto ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-22T18:53:34.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWlCTy1fbXFyUlQ4Z0lUVlZlQVBDLUV4Z2wwN1FXYlhScDFqSmktcmJVNHRDc3FORW9SVmdrOGlma0RwZEx4X09lOExKUXFZNlp6dWx2SDNCczNscnE4SkItZ19mZHMzX20zTm5CRjY5dEs1bEZXeVpnS2RwZ0lWY2xyUUs0R21ZYndOQnFaeWl2MGU3V2hQaDd1RWY3OWNV?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795538861187-5",
-    "title": "Inside Zverev & Alcaraz's jaw-dropping serving at Nitto ATP Finals",
-    "summary": "Inside Zverev & Alcaraz's jaw-dropping serving at Nitto ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-22T01:39:51.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3B3U3lvX2FVV3h3V3NBWllRZkhKdmhiT2RsazJ1Y0w0NDFMNTRHSGkxVlltUTVnLUZtR3ZWLWt3TEFxaXd6RW8wck1YbG95YmVyXy1IZGhpbmtJZHJTQ1VEQzJmMllVZzRiNnVEdk84cWZFQTJuTUw4NHNmeHFvazJyZXlnX1o3alJrQkZSWUxHMkNzNTJialVGTVg2Z08y?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
