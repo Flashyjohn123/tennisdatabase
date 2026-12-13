@@ -4,6 +4,54 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797194509957-1",
+    "title": "Landaluce, Blanch ready to battle for Next Gen glory: It all starts here",
+    "summary": "Landaluce, Blanch ready to battle for Next Gen glory: It all starts here. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-12T16:00:00.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQkduY2k1RFkydlFlczNjbnpVWmZkcG1QZW8tM3F2ZEgtWlZrbjROanB6OGNSam9QSG5sdE93MGs5aHF0Y0k2WGVHZnNnY24yajhsSUcxQW9RZGxRck9sY0ZhRXF3QnhFTTJQUFJudjZrU3lNWTl3VWNPd2R0eDBrLWJTdGZDeGNZTmpJY09uSlU?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797194509957-3",
+    "title": "Kouame & Sakamoto battle for Next Gen ATP Finals SF qualification Friday",
+    "summary": "Kouame & Sakamoto battle for Next Gen ATP Finals SF qualification Friday. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-10T23:14:09.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaDVVdkkzWXNhT2ctTms5RkhIRHpJQ2tNZTY5TVEybkdYa2lrR3IzRXRkWkZSclBTdGNYQUNPOTRFOVFlUURDRm5kRjBXSDZ4MUdkQ0xEektSbjRha09xRDBkRHZiWHJ0dlp0MWRMVVBVY0NXZktPelI4SlRhWGl4c2R5eHdyZlJvUmRhdHEtVHBnUExaeEtUSFY4ano?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797194509957-8",
+    "title": "Landaluce is next! Spaniard caps breakthrough 2026 with Next Gen trophy",
+    "summary": "Landaluce is next! Spaniard caps breakthrough 2026 with Next Gen trophy. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-13T19:18:45.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVkVoQVk1Ry0xR1FoSTIzWjVoVkNjTzlLYldPOW5JOC1zOWFlYi1DTW1CdUEzS19OSzBzZ3lLVkRMQkJ6bGxIRlJUQXg0d2RLRjQ4RjdoZ0tVN2FXNVdFM2V2NHJMUzhMSFpGaHpnWTA5Z2NLZ0hfTE1WUlFZOGFTaUV3cGI5dnhvcDBKM2o2cw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797133134917-0",
     "title": "Landaluce plays Sakamoto; Kumstat faces Blanch in SFs at Next Gen ATP Finals",
     "summary": "Landaluce plays Sakamoto; Kumstat faces Blanch in SFs at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
@@ -748,54 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-22T20:04:52.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVSHNrZU1xZWUtSmVDZmFKcXZsX09aMG5BV3dEME14Y2VESGwzbC1BQmYtRnR3MUV2bE0zNnRfaEJMMl9HY0tHeVdxVU91eGtFYkhQMUFSa2ozNXhWVG84ZzllXzRVb3dVdjhXbWVKeGNIQ092alZZ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795656200055-0",
-    "title": "Jodar breaks Agassi’s 28-year record with year-end Top 10 jump",
-    "summary": "Jodar breaks Agassi’s 28-year record with year-end Top 10 jump. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-24T11:29:14.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JSnQzU0tNVzdwRHdkRHNkZ0s1NE0wX00yUUNSQkFUcmV6RjlhbDBuNW14X1pTRm0ySEhqMHFWLUdQTnFtRFh6enRWMmtXSWtMNHFuelhETXNzcVJQdF91TFRjVDIwVHVTS1lhNGRTb2U0VkE?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795656200055-7",
-    "title": "Jannik Sinner announces surgery: 'See you soon!'",
-    "summary": "Jannik Sinner announces surgery: 'See you soon!'. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-24T17:21:51.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iU18xUTk1UVc2OVluWVlWSElNbTN6c2dSREdQNGRHWWV1bVVVQURuNVB5bTNwdm0tM1dsWEY0MVhXY2lSZmZZeDNNOTVwTHZIUGRtZnNDd2ktaml2dFhfM3pEN0JXZVViQVFzeQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795624492993-2",
-    "title": "Dietrich enjoying remarkable Challenger run; Passaro also wins 3rd title since October",
-    "summary": "Dietrich enjoying remarkable Challenger run; Passaro also wins 3rd title since October. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-24T03:20:04.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWlzWDVMWmlpd1RURlViVThDMGJmWXBYRHg0WV83MS1VM1hESUc4WURkRzBHZTFpSDNIdlNvcWduRVRaSWFzUGdLa1lsVEUya0FzRG9LdzdmU0Nobjg3WnJSeHgwTXFGWHNDakdNcy12eVBjbEpvR2FzbHZtUUFlQnV3?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
