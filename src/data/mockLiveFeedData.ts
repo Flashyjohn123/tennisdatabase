@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797133134917-0",
+    "title": "Landaluce plays Sakamoto; Kumstat faces Blanch in SFs at Next Gen ATP Finals",
+    "summary": "Landaluce plays Sakamoto; Kumstat faces Blanch in SFs at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-12T00:03:05.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUJxVXJlYlh2UzhSSldEUWhrMmJEUmlWYlZjLWQtbkd2c0dySm5lWXRLWUFsal91UGFURko3R2J4RUxOc0RaRWUxanpKWF8xREFrN3djTEF2R2pwcTVJYURxZ3duUVBSUjNQNEVwbkRiblh5M0N3TEV1bkMyYkp1c1JZS2hxME5iWHhMcENXZHhvYmVzVkZYY2tkZnhmQmVkSEZj?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797133134918-9",
+    "title": "Blanch wins all-lefty thriller, seals SF spot at Next Gen ATP Finals",
+    "summary": "Blanch wins all-lefty thriller, seals SF spot at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-11T23:50:43.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNTlXYUU4NEZ2Uk5UZFZObENEZkFVcXdSVmdMcEJxUTFYVnFudThoWW44bTJQMEZBUFQweFVWUWlzeTR4RC1NY1hWUGZUdHpiUFJiY0ZjdGtYd1lqVFVLUWdxdnNlNjhybHBPWEhkUjhINkp6UTVtdnZSOUlvWmY4ZVhNSFdGb20wbWIzRmxKanRwaUxEOU9GcS01SmJzQQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797066031393-5",
     "title": "Kumstat makes Next Gen ATP Finals history",
     "summary": "Kumstat makes Next Gen ATP Finals history. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-24T03:20:04.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWlzWDVMWmlpd1RURlViVThDMGJmWXBYRHg0WV83MS1VM1hESUc4WURkRzBHZTFpSDNIdlNvcWduRVRaSWFzUGdLa1lsVEUya0FzRG9LdzdmU0Nobjg3WnJSeHgwTXFGWHNDakdNcy12eVBjbEpvR2FzbHZtUUFlQnV3?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795624492994-9",
-    "title": "Lehecka defeats Auger-Aliassime to send Czechia to Davis Cup semis",
-    "summary": "Lehecka defeats Auger-Aliassime to send Czechia to Davis Cup semis. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-24T21:02:53.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53V1BpVnZEb1JxbHFqei1oSWtYTWJ1WkdlVlIyZXlJY3ZHcTE3MDlMS1JGU3ZNaVQ1RnpLdXI0MG4wVDNNUUtSVWplSEpYM1BaYks5bHZnMDI2ZWpGcUdyYTZmT1BWSm9MampSUjZ3?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795571264514-2",
-    "title": "Sakamoto, Blanch qualify for Next Gen ATP Finals debuts",
-    "summary": "Sakamoto, Blanch qualify for Next Gen ATP Finals debuts. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-22T15:41:34.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDdzR2NPdXMxbFBIbjFHaVhkTGdmdkJaeVRXa2tjX3ZHYVVYLWFReE15aXhueVZyNC1PaVFXbnFUd3lMb3lnYUtrQk1XSjA3cnNkX2R5dmxSMTJzMVhlSlFrZ1BVNnRxQ1Yza3NIUHF5MFFlUFltSFlZU1ZMbEt0RnBJTUNfT3pBcWt4eTNfVQ?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
