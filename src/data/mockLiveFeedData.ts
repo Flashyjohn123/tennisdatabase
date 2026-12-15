@@ -4,6 +4,86 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797326107316-0",
+    "title": "Sinner, with standout 2026, joins Federer & others on exclusive winning list",
+    "summary": "Sinner, with standout 2026, joins Federer & others on exclusive winning list. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-14T12:15:49.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nVHAza1NCbnRudDQtVXRwSmFlakdhSjhNVWZmMzlhQ3FIN01MTGhZUXhxM0pTak4zRmpCQjZ3bzFiaUtUWTJSVHU0QllsZXRiNjcyWlJtN093SkNyd3NZUjlEV2dIM1RtcEZwcExSS0tNRWlv?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797326107316-2",
+    "title": "Rajeev Ram Arthur Ashe Humanitarian Award",
+    "summary": "Rajeev Ram Arthur Ashe Humanitarian Award. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-14T14:56:03.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeHlxZUtTVFBDalc1OVBKT3FlZk1PREp5bV84NnczN1lGeFhVSlRIb0ljVExnSVV4RlZpaHBDV3hKS2pVOF9CeFFraVpkRk9RQkdwazJwR3daR1I0WnlzX3A3d2Z1WGJrSGoycThPYjk1RVFaSkdQVHJxTmVjOGxZaElVT0d4cjFXRkU0?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797326107316-5",
+    "title": "Who has won the Next Gen ATP Finals? Landaluce joins Sinner, Alcaraz & more",
+    "summary": "Who has won the Next Gen ATP Finals? Landaluce joins Sinner, Alcaraz & more. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-13T17:59:26.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUUNYQzhLSm1WWGwwcmEyeXRxaDI0d0l3SUNLOUZUeXRzb0Y5cXF6Z3h5cjNQT1NndUtzbU5PcGl6bHRIMGdhU3ZuTHBMT01zREQyOHpueUl5NWNqSDNqbTdVR2paY2xDSF9zTURROS1tT2taT0dka01vUHZVNUFCMkJCN3Brejc0V3E4?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797326107316-6",
+    "title": "Vote for Hot Shot of the Year: Unbelievable angles, around-the-net brilliance & epic tweeners",
+    "summary": "Vote for Hot Shot of the Year: Unbelievable angles, around-the-net brilliance & epic tweeners. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-14T16:55:40.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BNDh0U0tvNWNReS1PZVlzUTFyOGs5c29YWDQ2Mmt4bGZTMlBFcVpqbWNVdGNrbkNtTXVVVFBxZ3FnckdLR0pVeS1mRGR2WExQYWw5WXNyYlB4TnZFX2tfYm1LYnBBV3FHYWpnSExB?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797326107316-7",
+    "title": "Blanch: 'I am super proud we were able to finish the year this way'",
+    "summary": "Blanch: 'I am super proud we were able to finish the year this way'. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-13T19:35:16.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZVRhN0JzTVFGYXdjNXFpWTJ4X255eGM2MkJKQzFod1pOUmprV2g0YmZXVEJTbGU0eFl2VkNfNThLVHhSeTQ0cmUzR1JDRy1BN3JSNDZEbXNRNERDMkxJSmlfd01Od3BWMEdBcEtqNnc4b3ZZVlhhMTVQT3hpdlRyUnhkdUM?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797194509957-1",
     "title": "Landaluce, Blanch ready to battle for Next Gen glory: It all starts here",
     "summary": "Landaluce, Blanch ready to battle for Next Gen glory: It all starts here. Full real-time coverage direct from ATP Tour.",
@@ -716,86 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-27T22:50:23.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBERi1hRUZYbmtPeG4xaFppRHE2bkVLbVQ2bUhBcVoxbEp6b0RkQm02MTAxMUVKVERhNk16UF9wRDM0dzR3SVNmdkJUeWZITHlUeHBvNjNsVFZyYWlscFFiNEtpZVV3N2pLZU5rLXZxQWZCbzN6ZDFqUTh3?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795794879472-7",
-    "title": "Kumstat, Schwaerzler complete Next Gen ATP Finals field",
-    "summary": "Kumstat, Schwaerzler complete Next Gen ATP Finals field. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-23T12:52:49.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRml0RTNELXdCRmRGSzdHQ3Vvb1lwWnE4cF9XbW42dlVUbFFDSUg2dFJVX0FBUUdxVXE3TWo1STI0Wnpack5rbXBESW9yTVdSVG9GWkJZY3R2LXo2djZkMmh1aXlZQjVfTkVzSW5VNTkxY1hhZk1Ed3FjLWtNSS1WblJNODhpZ0lGenJ6SzVNYmVCUF80?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795742474966-0",
-    "title": "Jodar, Merida fire Spain into Davis Cup SFs as Alcaraz watches on",
-    "summary": "Jodar, Merida fire Spain into Davis Cup SFs as Alcaraz watches on. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-26T20:20:33.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeldBa05rRnFLVmQ4UzRMTWlsQUFMQzFxeUNNdC02Z2o5bkhGU096WW5Uc3h4U3VPZS1mcTdkT2ZiTVEyMGJ1WGVJS3lockxlRHFEdFlnd2tCaDJkZVRDUjFNalBQS01FSHpBcmFkSXBQbVZHZWRIWG9JaEJLeHJRLUtMZ1ZaaDlONUE?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795742474966-1",
-    "title": "Zverev notches 70 wins in 2026, joins exclusive list",
-    "summary": "Zverev notches 70 wins in 2026, joins exclusive list. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-26T16:36:55.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kNFE0ZmFsTUd0aWRXS29zRm9IOERzblFHTTRsbnVZMWJybTV1dGIwb0VoTGl2d081V0gwSFpHVThZdjk4cnNBd2ktX2RXQ2YySVF5ZnhLMG84cGtHZVRzZ1ZETUttT2o1Z1E?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795742474966-5",
-    "title": "Patten/Skupski send Great Britain to Davis Cup Finals SFs",
-    "summary": "Patten/Skupski send Great Britain to Davis Cup Finals SFs. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-26T15:10:32.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43ZUc4LS1iMnZQWW1LUVZPY3lrazRmaHc5dkpIb3ozNTRJZGR0VWxic0o2aWNlOTdlSmVuWUFIVDlsYlVmVW56SUdDdFoydWxLRE9DbGFpTExkOWNPTWJ1ZElYbG1odjMxMzVXc2F5OVBiQjk0OV9B?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795709273137-5",
-    "title": "Carlos Alcaraz's Nitto ATP Finals champion story",
-    "summary": "Carlos Alcaraz's Nitto ATP Finals champion story. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-22T20:04:52.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVSHNrZU1xZWUtSmVDZmFKcXZsX09aMG5BV3dEME14Y2VESGwzbC1BQmYtRnR3MUV2bE0zNnRfaEJMMl9HY0tHeVdxVU91eGtFYkhQMUFSa2ozNXhWVG84ZzllXzRVb3dVdjhXbWVKeGNIQ092alZZ?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
