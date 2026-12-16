@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797398819182-4",
+    "title": "Where is Maxime Cressy? Acing his math degree!",
+    "summary": "Where is Maxime Cressy? Acing his math degree!. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-15T17:08:57.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MQnNQUTBVdjd4Y3JxMHU0VmVCQkhTR2xIQ2FUbUhic2RMM00za0drZWsteGI4QmtidjdFZVRDeVUtUFp0dktGVklBNnBqbG8wTF9sR3hFUW9rSTNONlpNRnk3emdPNEM2VTZoTlBiWGYzV0cxdFFVcnhWWXM?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797398819182-5",
+    "title": "Hewitt, 17 y.o. Kouame & Popyrin among Australian Open wild cards",
+    "summary": "Hewitt, 17 y.o. Kouame & Popyrin among Australian Open wild cards. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-14T19:43:20.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94bVhaeFMySzkxWFh4Ym1VQ1NmZkp0eVJaaUU4QlVXdFFFTGdUcnhTZmlFakxhZFJySEdJQnBJQzlUeDNEVGlGenpXU3o4VGM3amJPWTVDekJTTWlCNzJVWEp6ZFRxVEtDd05rNlhTN24?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797326107316-0",
     "title": "Sinner, with standout 2026, joins Federer & others on exclusive winning list",
     "summary": "Sinner, with standout 2026, joins Federer & others on exclusive winning list. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-28T17:00:59.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZW8wWVgtMzZSc3IzLVQzeUtaN19DMzNGdUVGV2pONDF4QzFCWFRYMkR4OWxweGt3anl6a05TejBFSDA4UjlSMzdnT1NMV0dnLVdXTDlsblFXa2h3UVZqX09KVTVmU09LVWt6UlI5c01OM2JpczEzZUQ5Z0pqMGVWWWdJNDE?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795877436799-4",
-    "title": "Alcaraz's path back to World No. 1: How the Spaniard can close the gap in 2027",
-    "summary": "Alcaraz's path back to World No. 1: How the Spaniard can close the gap in 2027. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-26T05:15:32.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHlBQnlybmFIeTNFYjNjLTRhX1hpVjdKcEg0MEVjbGRrMkdUM3dBcHBYUXROYUNGeTZEN0VIZnZpeVk3c2pNQi1oN19pNTRVMUsxeUQtWk54ZEFvSC12UUxXZG9Xa2ItYjVUOU9kTmVSSFZJekVWRURTb1lSWmt3eTBSSE5Pdw?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795827331043-0",
-    "title": "Musetti pulls off double duty, Italy claws into fourth straight Davis Cup final",
-    "summary": "Musetti pulls off double duty, Italy claws into fourth straight Davis Cup final. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-27T22:50:23.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBERi1hRUZYbmtPeG4xaFppRHE2bkVLbVQ2bUhBcVoxbEp6b0RkQm02MTAxMUVKVERhNk16UF9wRDM0dzR3SVNmdkJUeWZITHlUeHBvNjNsVFZyYWlscFFiNEtpZVV3N2pLZU5rLXZxQWZCbzN6ZDFqUTh3?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
