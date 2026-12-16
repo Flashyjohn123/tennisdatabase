@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797438755213-0",
+    "title": "Alcaraz magic, Djokovic brilliance & more: Best ATP Tour matches of 2026",
+    "summary": "Alcaraz magic, Djokovic brilliance & more: Best ATP Tour matches of 2026. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-14T15:10:40.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rNG0ydklqN04tTVFPUTFydHo2MGV6UVlxZW9zNEJILTR5VkhBWF9oQm82NGg3dUZObHNLYTJpZ2FjU1BZeEdGOXRDbS15bWZtaGxMbldRZWtHMVNuenFYRDVZMzdZMHM?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797438755213-6",
+    "title": "Djokovic returns to Adelaide in 2027",
+    "summary": "Djokovic returns to Adelaide in 2027. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-15T14:34:33.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lNFlvY1A4VWxVMjFiN0UyeXE0Ujl3bm1mbHFiOUVYUElGalRqSWl5czVkNGZtM3R6QkQ3bnItVDhPVHNUYWVLcjd2aC14Rng0T1BfbVBWVkRuN1JOT2lIS2plZDR1NlZybTVHRzAtWm5EYXM?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797398819182-4",
     "title": "Where is Maxime Cressy? Acing his math degree!",
     "summary": "Where is Maxime Cressy? Acing his math degree!. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-27T16:05:39.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAySmpvOGZnb1VTMzFneXAwSGxEU3hGOG9MeXI4X1ZtTEo3NmxXM0EtQ0E1LTVvWVdYazVtcmtkOGlFUmc1c3pCcXdJd1YyT2Naa2Z5V2hINlVLUmNaOC1PeFF0ZDVpM2hqVUs1cHRR?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795927981510-7",
-    "title": "Vonn, Becker, Duplantis send Sinner support following surgery",
-    "summary": "Vonn, Becker, Duplantis send Sinner support following surgery. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-25T12:17:17.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MZkxiQm1QckV0MUsyRjVnS1FmVkEtdFREVGpKRjJwQmFEcXRNQ0lNbmhST0pjVExfcE9HaTJMZGh0R0NIeGZoUWhvZHNEQTZSTWNJVmNlZjNWT3A1R19RWUpldnZ5VVRoOWRBZGtwRWl1NmZDdUZj?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795907467224-0",
-    "title": "Alcaraz seals Spain's return to Davis Cup final, where Italy awaits",
-    "summary": "Alcaraz seals Spain's return to Davis Cup final, where Italy awaits. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-28T17:00:59.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZW8wWVgtMzZSc3IzLVQzeUtaN19DMzNGdUVGV2pONDF4QzFCWFRYMkR4OWxweGt3anl6a05TejBFSDA4UjlSMzdnT1NMV0dnLVdXTDlsblFXa2h3UVZqX09KVTVmU09LVWt6UlI5c01OM2JpczEzZUQ5Z0pqMGVWWWdJNDE?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
