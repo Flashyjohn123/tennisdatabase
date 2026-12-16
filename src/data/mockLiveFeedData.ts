@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797464442711-6",
+    "title": "Zverev Sr. earns ATP Coach of the Year honours",
+    "summary": "Zverev Sr. earns ATP Coach of the Year honours. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-16T14:59:27.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sLVhmMTlMUjNZaDR1RFNlR0N6cEU5dXNub1RnU0kwNGJGOXZfSWVnZXIwVWM0TlFzb3dUMW9od1M3Vk1CdFNBc29qRkZLcTA4a2pRcUVzME9qeWoxUnNpMmhWbHJjb3BzSzNNTW9qby1sYXJ3ODFYME9weVI?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797438755213-0",
     "title": "Alcaraz magic, Djokovic brilliance & more: Best ATP Tour matches of 2026",
     "summary": "Alcaraz magic, Djokovic brilliance & more: Best ATP Tour matches of 2026. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-29T17:44:51.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CbGlOU1JrZi1EWnNrR3NLSXhJTTc4eHN6eV9uelBBdUxORGdDS05CeWZESWdzNXJtZEZtbDc5aTFzQ1I4SDFiZnFlVDBrWHhJQ0dYaTV5bUVYUFRDQ2JEbnZEQ04yemVZNGpjOWlfM3VVbkkxaHg1RmUydy1qRU0?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795963815891-4",
-    "title": "Kouame: From Sarcelles to ‘the future of France’ & #NextGenATP history",
-    "summary": "Kouame: From Sarcelles to ‘the future of France’ & #NextGenATP history. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-27T16:05:39.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAySmpvOGZnb1VTMzFneXAwSGxEU3hGOG9MeXI4X1ZtTEo3NmxXM0EtQ0E1LTVvWVdYazVtcmtkOGlFUmc1c3pCcXdJd1YyT2Naa2Z5V2hINlVLUmNaOC1PeFF0ZDVpM2hqVUs1cHRR?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
