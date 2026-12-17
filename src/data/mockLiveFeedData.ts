@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797543605795-4",
+    "title": "Djokovic turns back the clock: What was the best Grand Slam match of 2026?",
+    "summary": "Djokovic turns back the clock: What was the best Grand Slam match of 2026?. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-17T15:40:33.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpYm9pTGNxTWRjTjBZWXNDdFI1SVFYRTJHaHlkY0F6TWhfODhFWVpmUzNZOUYxeVc2cWgxTVh2c192T2NIS1JpbWJYNlo5NG1OQ3dZRXBzUlkxUy1XeUhLbC1sdjQwdm90MjJIY2V5aHg?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797543605795-6",
+    "title": "Sinner wins fourth consecutive Fans’ Favourite honour",
+    "summary": "Sinner wins fourth consecutive Fans’ Favourite honour. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-17T14:14:32.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTN6emg0cVc5M3pieEIzUUF6RVA2M2d0NjVGRWozTHBjSlU5NHdQVWc3T3FOUmNxb0hQN01uNklYZFZoOEhNZjk4YnVpLUxWVlowczVJaW05bDJ0cGFKNzVUVlQ2c0dYOE9KNC03emNuMDNZaUpwc1ZtOWhjd25sZkt3?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797464442711-6",
     "title": "Zverev Sr. earns ATP Coach of the Year honours",
     "summary": "Zverev Sr. earns ATP Coach of the Year honours. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-29T22:07:30.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkamVGMUEzS2Vhd3ByVHBVbjlOOXdrajNSb3dfRVVETjdFRlBzdUhPYThJOGd2cUpnckE0d0hnd0dxYlZCT1dxSTVacXB0X2E1ckw3Sm9yUTMzTlpFR3Y2OFpoWlpfdGRqbnVKeGpaMDNDU25vbWZ0RTdhVE4?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795995279358-6",
-    "title": "Alcaraz fires Spain to title-deciding doubles in Davis Cup vs. Italy",
-    "summary": "Alcaraz fires Spain to title-deciding doubles in Davis Cup vs. Italy. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-29T19:29:11.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTHJDbWdCNl9sRjhYR3hZY0tpNFpFZUFXVlAwdEh3elhBZ3NkZ1FxYnUzNU9XUVRuMGp2NDhNd05zajdERjRkVFIzSFF5TXVIeU12cDZfdlZERHZCblE2LWNXbFJocms3MHp4MXpMUG1KaTZhRHIyZWY2QmNjOTBNNGtB?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795995279358-7",
-    "title": "Musetti fights in 3-hour epic, puts Italy on brink of historic Davis Cup title",
-    "summary": "Musetti fights in 3-hour epic, puts Italy on brink of historic Davis Cup title. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-29T17:44:51.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CbGlOU1JrZi1EWnNrR3NLSXhJTTc4eHN6eV9uelBBdUxORGdDS05CeWZESWdzNXJtZEZtbDc5aTFzQ1I4SDFiZnFlVDBrWHhJQ0dYaTV5bUVYUFRDQ2JEbnZEQ04yemVZNGpjOWlfM3VVbkkxaHg1RmUydy1qRU0?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
