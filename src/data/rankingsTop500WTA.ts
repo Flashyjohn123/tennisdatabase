@@ -859,7 +859,7 @@ export const RANKINGS_TOP_500_WTA: PlayerRankSummary[] = [
     "country": "Czech Republic",
     "countryCode": "CZE",
     "flag": "🇨🇿",
-    "age": 30,
+    "age": 31,
     "points": 1133,
     "tournamentsPlayed": 19,
     "winPercentage": 67.1,

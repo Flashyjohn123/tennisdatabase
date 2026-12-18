@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797564486420-7",
+    "title": "ATP confirms leadership transition, with David Lampitt to serve as Interim CEO",
+    "summary": "ATP confirms leadership transition, with David Lampitt to serve as Interim CEO. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-17T15:01:33.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmNVcmhsalZld1FXMWUzblU3SzVnaVQwcmxLbzh6ckNmQzJKRXRkZFU3Q1hjem8wYXJWNzVSOXhuR3FJV3JPemRMQXVpT1hycVgyazZNSWV1Q0p3SllSSThmMXpvbnR6bm9ReHBQUGRsZVNpeWtRYWtmVk9vOGJUQjlDZTl6eWs?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797543605795-4",
     "title": "Djokovic turns back the clock: What was the best Grand Slam match of 2026?",
     "summary": "Djokovic turns back the clock: What was the best Grand Slam match of 2026?. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-29T15:59:11.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ocVE3MnIySVBBd2wtcGRWZTRIb1RfWFQtZFN5S0c2WGZ2MlRZTFFxWmwxZGZEMXlQMnVtbFlQeGNCZDBnbGlUQmM0Q0xURkQzZVhGQ0oyaFJTUDZ0VXplSERQMlRGYmFCMndEa3RZWHg?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795995279358-5",
-    "title": "Musetti & Vavassori beat Alcaraz & Granollers to win Davis Cup for Italy",
-    "summary": "Musetti & Vavassori beat Alcaraz & Granollers to win Davis Cup for Italy. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-29T22:07:30.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkamVGMUEzS2Vhd3ByVHBVbjlOOXdrajNSb3dfRVVETjdFRlBzdUhPYThJOGd2cUpnckE0d0hnd0dxYlZCT1dxSTVacXB0X2E1ckw3Sm9yUTMzTlpFR3Y2OFpoWlpfdGRqbnVKeGpaMDNDU25vbWZ0RTdhVE4?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
