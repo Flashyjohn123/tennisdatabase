@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797629300869-4",
+    "title": "Landaluce on the fast track: How the Accelerator helped fuel his rise",
+    "summary": "Landaluce on the fast track: How the Accelerator helped fuel his rise. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-16T14:29:27.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYXlKajgwckJralYyRGliUl9qc3ZsbV83dWVoanJ0bm5Rc3hoUmNhazBrQXN6NDdVdHcwUmowSUxjaUNqSmxyanlQTENTVGFzYzFtVFFIdE5WUnJLRFJ3YmlydlFGYlJUZlZiR3hnaGJVSEtUMmpOMW41UFcyX2Y3cG95dUNzQmFHQVV4am53TGl3WDdXR1ow?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797613911918-7",
     "title": "Jodar claims 2026 Breakthrough of the Year",
     "summary": "Jodar claims 2026 Breakthrough of the Year. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-01T15:03:05.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4VF9qS2xSZlVoMzdrb00xUUhPQlFtczh3YVBaVHB6YmRpeUpZazR2NFdxT3pkMThqLUxrTUNuM3FGcXhPVlpEay1HeHQ2UU5BcHV2d1FhdVF2N3pNT3ZsQWVCbndnNGRWcnZWdGQ2WnVhQThTWGc?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796113152831-7",
-    "title": "FITP’s grass-court ATP 250 tournament comes to H-FARM CAMPUS in 2028 | ATP Tour | Tennis",
-    "summary": "FITP’s grass-court ATP 250 tournament comes to H-FARM CAMPUS in 2028 | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-29T14:29:10.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWhIODBab2J5U0lQd0NHRlBxZTk3Qmd0MThJWTBuRVliNmIzcG9JMG1rUVlaREowLXN5OEZQb25CVUZJb0JET2xhbTNRSENqNEZxUXhMNGNxR1lwSXFwYTZvTmJfbm85QUhvSWJub2U5djZCWnJRM09Uc0dSOGgxWg?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
