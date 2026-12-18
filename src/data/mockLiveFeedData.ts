@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797613911918-7",
+    "title": "Jodar claims 2026 Breakthrough of the Year",
+    "summary": "Jodar claims 2026 Breakthrough of the Year. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-17T16:11:34.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaVdGeE03UXZFU1A3S3dVekkyTVhOejVmUDM4X1g1cUJvVHpQNUNVeFRweVBpUnNDSkk4cGxGR0tDOXdCaUNTb0JhYXhiQV9aOFg1dWZMTjdENjRJMWZKd2VFaXBSWkQzczJ3WG9rYlNnZkthYWs4TGFFVmNpcExySGVhenY?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1797613911918-9",
+    "title": "Jodar, Shelton, Fils: Top-10 stars feature in Best ATP Comebacks of 2026",
+    "summary": "Jodar, Shelton, Fils: Top-10 stars feature in Best ATP Comebacks of 2026. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-16T14:39:47.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Cb0x2QnpZMXYxTHZBWnJVMzM4MVAwV3FRSzE5dFZhTlE3R2s3bDJJbVJCLWw2YmtvaWE1bjdZNEFHZjBub2Rndk1TcjZGNU05U3BQOXN5eDkybHZMc3ZVWi1CbWdCZmRHMkE?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797564486420-7",
     "title": "ATP confirms leadership transition, with David Lampitt to serve as Interim CEO",
     "summary": "ATP confirms leadership transition, with David Lampitt to serve as Interim CEO. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-29T14:29:10.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWhIODBab2J5U0lQd0NHRlBxZTk3Qmd0MThJWTBuRVliNmIzcG9JMG1rUVlaREowLXN5OEZQb25CVUZJb0JET2xhbTNRSENqNEZxUXhMNGNxR1lwSXFwYTZvTmJfbm85QUhvSWJub2U5djZCWnJRM09Uc0dSOGgxWg?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796016574417-6",
-    "title": "Musetti downs Mensik to move Italy closer to Davis Cup final",
-    "summary": "Musetti downs Mensik to move Italy closer to Davis Cup final. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-27T17:04:32.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YbU5CZmctVVBkVVM0ZUJTaXBTakhOSTV1TXVGTEVrWXJXME5EWjkwUjV1ODQtTXctQVJpMEdnQW9YN2ptSlY0TlBqQlZJcjlXQ3A2Qm5xdGZaWDNDemRvTm1ZRkRpMlNDNEhhXw?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1795995279358-3",
-    "title": "Rei Sakamoto's journey on the ATP Tour: Big ambitions, bigger personality | ATP Tour | Tennis",
-    "summary": "Rei Sakamoto's journey on the ATP Tour: Big ambitions, bigger personality | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-29T15:59:11.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ocVE3MnIySVBBd2wtcGRWZTRIb1RfWFQtZFN5S0c2WGZ2MlRZTFFxWmwxZGZEMXlQMnVtbFlQeGNCZDBnbGlUQmM0Q0xURkQzZVhGQ0oyaFJTUDZ0VXplSERQMlRGYmFCMndEa3RZWHg?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
