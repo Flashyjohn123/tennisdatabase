@@ -5359,7 +5359,7 @@ export const RANKINGS_TOP_500_WTA: PlayerRankSummary[] = [
     "country": "Australia",
     "countryCode": "AUS",
     "flag": "🇦🇺",
-    "age": 28,
+    "age": 29,
     "points": 232,
     "tournamentsPlayed": 25,
     "winPercentage": 64.1,

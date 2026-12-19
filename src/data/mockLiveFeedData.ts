@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797650549917-8",
+    "title": "Zverev, Sinner, Alcaraz & Jodar headline 2026 ATP Awards",
+    "summary": "Zverev, Sinner, Alcaraz & Jodar headline 2026 ATP Awards. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-18T15:01:43.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ON1RySHlDODVDTXhUakJBTVMxMGdqTmgyYzdHTjNZMHZJc193d2lwUzFiYTROcHRRQTFPclBXSTRnRHVraEJ6eF9VanBkX29PVTZqWlBTMjlXLWhKWXZHdHRycWN3SGgtd2Vj?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797629300869-4",
     "title": "Landaluce on the fast track: How the Accelerator helped fuel his rise",
     "summary": "Landaluce on the fast track: How the Accelerator helped fuel his rise. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-01T01:14:14.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SenVyWS1YZ1dkTDlNaEo4N2kwUGRhZnI2TVFLZ2MwbjlZR0VzaFhLWTl6VHQxMjNqQS0xVi1GUjA2ZEFpaWdPR3NNdEZGelJHRDgwU2pXa0NVTU9HTlctSlNB?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796205210828-5",
-    "title": "2026 ATP Awards: The Nominees Are...",
-    "summary": "2026 ATP Awards: The Nominees Are.... Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-01T15:03:05.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4VF9qS2xSZlVoMzdrb00xUUhPQlFtczh3YVBaVHB6YmRpeUpZazR2NFdxT3pkMThqLUxrTUNuM3FGcXhPVlpEay1HeHQ2UU5BcHV2d1FhdVF2N3pNT3ZsQWVCbndnNGRWcnZWdGQ2WnVhQThTWGc?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
