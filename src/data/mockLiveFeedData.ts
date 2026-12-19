@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797679086842-0",
+    "title": "Alcaraz wins 2026 Stefan Edberg Sportsmanship Award",
+    "summary": "Alcaraz wins 2026 Stefan Edberg Sportsmanship Award. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-18T15:01:43.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmNwcGJXLUJyRHpDVkFyT2lqMlJhbmNuM2tlOFQ0SkNrZ1dFR2NMQjAxSXFvLUR3VHF4UmNfanYwanJoU1czVHB0QVAxeDRmMjZWZDhlRWwyckdYbmJjTDIyb1dHZHY1MWEzQk1kTGRXTG1DbUpyRmdudVpKLTJ2TFJpc1luam9FQkVr?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797650549917-8",
     "title": "Zverev, Sinner, Alcaraz & Jodar headline 2026 ATP Awards",
     "summary": "Zverev, Sinner, Alcaraz & Jodar headline 2026 ATP Awards. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-02T18:23:37.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGVIb1NNQnp3b05UOHNpWTczUTMzUVVFQ3pzWjNwLVRvUHJYQ0YzOGF4blRBeVRDcjdkNVVMUTJiWTlPNDdZYmlFZUl5R2o4cTdGMGJXQVY1VFBfbzc3VFlObnJjZ3l0TGNPcFc4T3BJYkpvOEJZd1l6U0FSRHd2aEs4QTY?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796205210828-0",
-    "title": "Goffin runs blazing time in debut marathon following tennis retirement",
-    "summary": "Goffin runs blazing time in debut marathon following tennis retirement. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-01T01:14:14.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SenVyWS1YZ1dkTDlNaEo4N2kwUGRhZnI2TVFLZ2MwbjlZR0VzaFhLWTl6VHQxMjNqQS0xVi1GUjA2ZEFpaWdPR3NNdEZGelJHRDgwU2pXa0NVTU9HTlctSlNB?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
