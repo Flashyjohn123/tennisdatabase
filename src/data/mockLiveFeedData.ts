@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797735711695-7",
+    "title": "Berrettini withdraws from the Australian Open",
+    "summary": "Berrettini withdraws from the Australian Open. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-18T20:17:34.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQTDFXU001Q1FqbmZHdmwxY2VpVDBwVEFTbWRYRTlBSmNlS3pvYlZvZjNBaG53YmJkNlBMZ002QUV4ZjZRM3BuVEp5bFNpYlI4SXN1akw1SVhBRXRDSFcteXVLdi1ib3dJZ1E3dEpUcU1OTk5YVWZQMnZZcW5NVEU?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797679086842-0",
     "title": "Alcaraz wins 2026 Stefan Edberg Sportsmanship Award",
     "summary": "Alcaraz wins 2026 Stefan Edberg Sportsmanship Award. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-30T16:56:47.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84MEVQR3g1aUc5OTF0d0k2U3VtUzduRkdQb1E2NFJDdGc2OHl0LXhhWHNMSTVCNl9ITUl5em5zUFFINTNOU09ZVFZGb01JZER2RUZLd3lwcWE3aGxMME1Ua2VjVWpnaHM4eXRPNzNFbVVVN3dZeXl3MA?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796376381673-4",
-    "title": "Next Gen ATP Finals 2026: Draws, Dates, History & All You Need To Know",
-    "summary": "Next Gen ATP Finals 2026: Draws, Dates, History & All You Need To Know. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-02T18:23:37.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGVIb1NNQnp3b05UOHNpWTczUTMzUVVFQ3pzWjNwLVRvUHJYQ0YzOGF4blRBeVRDcjdkNVVMUTJiWTlPNDdZYmlFZUl5R2o4cTdGMGJXQVY1VFBfbzc3VFlObnJjZ3l0TGNPcFc4T3BJYkpvOEJZd1l6U0FSRHd2aEs4QTY?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
