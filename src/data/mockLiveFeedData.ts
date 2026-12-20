@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797784563685-5",
+    "title": "Cap Cana, Rafa Nadal Open among 2026 ATP Challenger Tournaments of the Year | ATP Tour | Tennis",
+    "summary": "Cap Cana, Rafa Nadal Open among 2026 ATP Challenger Tournaments of the Year | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-18T14:49:20.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EWExQUDRMNTdyZW4tWTlSZ1hPMUxQb3FYNTZLdDVIZkN1S1N2bmE4cWRVRU9ENlVmOUt3eG5sWUdJTWhhZHVRRllXTWZXZGU4dS05VV9aaXhFbXI3QUZCZXd5ZVRPWmVqVUZDTmF2VmtDZG8yNkgyV1ln?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797735711695-7",
     "title": "Berrettini withdraws from the Australian Open",
     "summary": "Berrettini withdraws from the Australian Open. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-01T18:29:19.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iSWl6UDZnYl9YUW5YNGlrRkt4WVp0ZFdUTmVWMjVaR0hxNzZkTkZ3RUhFYXNycUpUNGVsZktkWGNSUVk5bHozOGFZTkViSGJiWVRXZ0FwVXlSemNMQXIyeTFLVFdDWGdRd011YXRuODJQVUhjTjdxX3ln?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796376381673-3",
-    "title": "Alcaraz 'hurt' by Davis Cup defeat, but ends 2026 season with this incredible feat...",
-    "summary": "Alcaraz 'hurt' by Davis Cup defeat, but ends 2026 season with this incredible feat.... Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-30T16:56:47.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84MEVQR3g1aUc5OTF0d0k2U3VtUzduRkdQb1E2NFJDdGc2OHl0LXhhWHNMSTVCNl9ITUl5em5zUFFINTNOU09ZVFZGb01JZER2RUZLd3lwcWE3aGxMME1Ua2VjVWpnaHM4eXRPNzNFbVVVN3dZeXl3MA?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
