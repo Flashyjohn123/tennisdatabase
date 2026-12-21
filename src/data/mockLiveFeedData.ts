@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797897420120-8",
+    "title": "Rivalries Of 2026: Fils vs. Jodar",
+    "summary": "Rivalries Of 2026: Fils vs. Jodar. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-21T20:09:02.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oWTBZaVpWbEJhNzVnZjRHMXVBNE52Sk9ZcTM5X3A0T0RyU0RWdGZmcEZtaWFIdGVlOTRHX0RPNVZrVkU1MWo3bHdRVlQ2LXNic0VNZF9nWGtBSEtIcDJWTWJCb1AwNGFPTDVnT0R1QURRTTg?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797861322512-7",
     "title": "Adelaide centre court to be named after Hewitt: 'Incredibly humbling'",
     "summary": "Adelaide centre court to be named after Hewitt: 'Incredibly humbling'. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-30T16:04:13.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mNUk2eEtNT0REMTkySkxtM2RUamhqNFQ5Q0dwMEw1bU1sQl9wenpFc0dnN1J4WTM1cDZPLUdWd0JkenZoZ3R1bUZoQm9tZlN0TEVEYXVMVnFPTUdrNUY2WUx1VEdPeEtaWThUVG1iWQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796482723576-9",
-    "title": "News | ATP Tour | Tennis",
-    "summary": "News | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2020-04-30T07:55:47.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xdmxJQm4tcHR0THdjaWdxdkd2dThZcVpkLTR2UG5NZXpMY3llejBHZ3JQa0lEMlU4My1xcjFrWFRLU0Z4QTFmSjZjTXBrc0V0QzVtd0pEbXdJdHFOazl4Rw?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
