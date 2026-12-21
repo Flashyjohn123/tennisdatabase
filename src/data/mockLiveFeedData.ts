@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797861322512-7",
+    "title": "Adelaide centre court to be named after Hewitt: 'Incredibly humbling'",
+    "summary": "Adelaide centre court to be named after Hewitt: 'Incredibly humbling'. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-16T21:14:27.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kZ1VtblROVVJiLVVMS0ZFOTdvNzRmZjJDbFYydXYtLXBSbVNBeldUUUduc2FLaXA0RG5nZmppVVJMczhtMUIyUzUzYk10VURvRlRpOG9hbm9BVjdfV0JlamlFZlZ4NDE1c0NJZDRVYWFuTlVwdGxPZ1FB?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797784563685-5",
     "title": "Cap Cana, Rafa Nadal Open among 2026 ATP Challenger Tournaments of the Year | ATP Tour | Tennis",
     "summary": "Cap Cana, Rafa Nadal Open among 2026 ATP Challenger Tournaments of the Year | ATP Tour | Tennis. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2020-04-30T07:55:47.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xdmxJQm4tcHR0THdjaWdxdkd2dThZcVpkLTR2UG5NZXpMY3llejBHZ3JQa0lEMlU4My1xcjFrWFRLU0Z4QTFmSjZjTXBrc0V0QzVtd0pEbXdJdHFOazl4Rw?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796414991282-0",
-    "title": "Federer & Nadal share a court ‘just like in the good old days’",
-    "summary": "Federer & Nadal share a court ‘just like in the good old days’. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-01T18:29:19.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iSWl6UDZnYl9YUW5YNGlrRkt4WVp0ZFdUTmVWMjVaR0hxNzZkTkZ3RUhFYXNycUpUNGVsZktkWGNSUVk5bHozOGFZTkViSGJiWVRXZ0FwVXlSemNMQXIyeTFLVFdDWGdRd011YXRuODJQVUhjTjdxX3ln?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
