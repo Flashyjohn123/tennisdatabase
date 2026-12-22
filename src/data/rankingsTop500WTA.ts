@@ -1219,7 +1219,7 @@ export const RANKINGS_TOP_500_WTA: PlayerRankSummary[] = [
     "country": "Colombia",
     "countryCode": "COL",
     "flag": "🇨🇴",
-    "age": 24,
+    "age": 25,
     "points": 953,
     "tournamentsPlayed": 23,
     "winPercentage": 79.6,
