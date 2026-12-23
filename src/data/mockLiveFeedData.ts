@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1797999347180-8",
+    "title": "By The Numbers: 2026 ATP Challenger season",
+    "summary": "By The Numbers: 2026 ATP Challenger season. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-22T15:58:29.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uYUdaT1dGT0Y4Z3JUR0lPT212U1hqR0JpajZXT1R3dlcyVWswWUlBWXhrX0hMMFZfUzBDUEhueGc3QTBsLWVSYWh3LWVITmd4bk1ON1owOXRtMGg5djUwSEQ0M244RXQ5TURkQXVvOA?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797917182955-0",
     "title": "What were the best photos of 2026?",
     "summary": "What were the best photos of 2026?. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-05T08:00:00.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ZWtHVnA3ZWtrYklFRVdlQWFEd1daaGJONnFNMXdlNHhuTjhNVDI3QmZMZ29ON0pIWFBYWFpjTkk1VXJtaFViZnJlQ1RVQnlvM1JMdnpIaGlUanZHcUExaXRaSVMyN2U4WjFueDdlMTE?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796533610615-2",
-    "title": "How Blanch is making his own impression ahead of Next Gen ATP Finals debut",
-    "summary": "How Blanch is making his own impression ahead of Next Gen ATP Finals debut. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-02T19:59:35.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82eU1rMHNyOXA3aVJHU3MyemM0Q3ZrV1prWnU4QXZpXzBiZG5tZXlTajE2WWcxUWpLblpvNzczUnJJd2R6cnBER19xdC0wTUVMOC1qVEkyRDdMQ3ZKMDZQWHpBWk1CY2J6VXFURVBB?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
