@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798064864075-1",
+    "title": "Peers announces upcoming retirement",
+    "summary": "Peers announces upcoming retirement. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-22T20:58:29.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnQ5cmViaUM1eF9uc0I2RnhpMU8tVmtZeTU5aHBaNnM4cXZkclJ6Wk1CMlQ4Q0tqMHJCM1pjS3VKUlZlQlFpUGdYZEhVTlAyU3JsQzN4S0wyekRCWWRqVkJwVlBjZmJrOTJsSDF1akdISkZwMWxsM3RTMG8?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1797999347180-8",
     "title": "By The Numbers: 2026 ATP Challenger season",
     "summary": "By The Numbers: 2026 ATP Challenger season. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-07T11:10:56.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZT1dpQVBvU1JpQzJwa0RWZ1lrVVdrRThOMnZ6UlFvcGZwekhEa0JZTERVZ2E3eDRFcUlnQThpX0VPeUtQSEt5N0cxYUlwOWM2d0ZNYWpuaFhsWkZzNl9KbmgwLWRUVEc0Vnk4ejl3?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796721250782-6",
-    "title": "Kumstat, 19, keeps surprising himself in historic Challenger run",
-    "summary": "Kumstat, 19, keeps surprising himself in historic Challenger run. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-05T08:00:00.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4ZWtHVnA3ZWtrYklFRVdlQWFEd1daaGJONnFNMXdlNHhuTjhNVDI3QmZMZ29ON0pIWFBYWFpjTkk1VXJtaFViZnJlQ1RVQnlvM1JMdnpIaGlUanZHcUExaXRaSVMyN2U4WjFueDdlMTE?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
