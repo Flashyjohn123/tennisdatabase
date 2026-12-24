@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798086184664-5",
+    "title": "Zverev, Alcaraz, Sinner battle among ATP No. 1 Club highlights of 2026",
+    "summary": "Zverev, Alcaraz, Sinner battle among ATP No. 1 Club highlights of 2026. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-23T16:48:29.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXNzlfUU5XUjlUcEdQOG9Bb0ZWZHlCb0sxRkJ1M3dCcUxaX2pXN0NzM0ZFOHpZZHlpa0FYdXA1SWFvTlVQaDFPeEsxOE96X0hNSWJiUWNrMVdDR2xzc3FCd3hOOEQzaFdibkE?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798064864075-1",
     "title": "Peers announces upcoming retirement",
     "summary": "Peers announces upcoming retirement. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-06T16:13:55.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwcjB4Y2N4Ynd1eWw4YmhaUldPTGVjMVhQYzdKNXNLLVBpeUwtRWJzRE05YUtNS3ZMdzRkM2xPN3Eydi13bWYtOHBlRVI5cXJMSURmQVRUc0J2Q3dOSmo2anFMdzlvY2ljUzgyYWhBRGZwUGlEclhjTzZTNA?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796721250782-2",
-    "title": "What is the Next Gen ATP Finals draw?",
-    "summary": "What is the Next Gen ATP Finals draw?. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-07T11:10:56.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZT1dpQVBvU1JpQzJwa0RWZ1lrVVdrRThOMnZ6UlFvcGZwekhEa0JZTERVZ2E3eDRFcUlnQThpX0VPeUtQSEt5N0cxYUlwOWM2d0ZNYWpuaFhsWkZzNl9KbmgwLWRUVEc0Vnk4ejl3?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
