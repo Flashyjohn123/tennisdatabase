@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798117226071-1",
+    "title": "Hot Shot of the Year: Miedler’s double dose of trickery",
+    "summary": "Hot Shot of the Year: Miedler’s double dose of trickery. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-22T16:03:29.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tNV8zektaemVyREdWVjQ5MEtjN1FYUzJPTEJXN3A0eFJ5Y3ZRX3FYS1p6MmxFZ0tqU2s0YTBqM1lhOVoyNDZUajh3RlhYR1RwVWZNNTRNV2lkSmUxYXhOVVBBRFZ0azJLRzZZUmlB?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798086184664-5",
     "title": "Zverev, Alcaraz, Sinner battle among ATP No. 1 Club highlights of 2026",
     "summary": "Zverev, Alcaraz, Sinner battle among ATP No. 1 Club highlights of 2026. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-07T11:14:01.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTdmN2U2ZDRCWVJ5Uk5xYUJlamJIemZZRlE3NEdyR1BMWi01anlRRGF5aC14elV6WXhOSjhGTDRwYTNVR0JBeWRIOGpTS2tXdXNVZE5WeklqYWtnUDJHaGhuUHNyS281SDFHUmdDRGk5MG1KYjhhMXA3VEo5eWF1aFhFamxiX3JwX1R4eVpKTnV6WWNaSHZWSlE2Z0JwTFM3eUVEVQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796721250782-1",
-    "title": "Basile's Federer admiration: Childhood tears & a one-handed backhand",
-    "summary": "Basile's Federer admiration: Childhood tears & a one-handed backhand. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-06T16:13:55.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwcjB4Y2N4Ynd1eWw4YmhaUldPTGVjMVhQYzdKNXNLLVBpeUwtRWJzRE05YUtNS3ZMdzRkM2xPN3Eydi13bWYtOHBlRVI5cXJMSURmQVRUc0J2Q3dOSmo2anFMdzlvY2ljUzgyYWhBRGZwUGlEclhjTzZTNA?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
