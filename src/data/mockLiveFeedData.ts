@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798171303116-2",
+    "title": "Fonseca withdraws from Brisbane, provides update on recovery",
+    "summary": "Fonseca withdraws from Brisbane, provides update on recovery. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-23T21:33:29.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NMXJoOG5fOHRST0NQZ3Y3ZG5QR0Q2Y0p6NTUxbWhrYWNDMmFBYjdSYTV6bkxvZDI0amdaUEUwVjZiVWc5dlRRSlVDYV9DbTFvdUNiX2tuS0FJNW1yWXBtaVZ3eHZXOElFcUE?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798171303116-4",
+    "title": "Alcaraz & Fils headline Under Pressure Kings of 2026",
+    "summary": "Alcaraz & Fils headline Under Pressure Kings of 2026. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-23T21:28:29.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHlVNEJ3SzgyU242NWZrX0xpcXN4TnVCQ0FYSWF4UF9QVzUzV1I4Sl9vZklCQnliRGFHNEdfcHVlUVFUX3lDZ01yR0xLZkpvbVZJT1Q5UEZoX0F6WGJVdFl2aGkyclZjaFFMVzBGZU01VkJkT0h3QmpPQUhYZTVTbXFn?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798117226071-1",
     "title": "Hot Shot of the Year: Miedler’s double dose of trickery",
     "summary": "Hot Shot of the Year: Miedler’s double dose of trickery. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-11-25T08:00:00.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ETzBGOS1nemxGWXQtTDRoNXo1MEZDZU5IejhXV3B0VnRBb3hsVFdfMzFqX1JHUnh5UkxRR2xZTVF3MTNqcGpSQXFUbkg5ZGNCY291YXBicldrdTB1NXJWSjF2cmxjNzdWWEtLZGY1RFNjZw?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796770380725-7",
-    "title": "Lehecka reflects on Next Gen ATP Finals springboard: 'Like another universe'",
-    "summary": "Lehecka reflects on Next Gen ATP Finals springboard: 'Like another universe'. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-04T16:13:55.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zVEtZMGp1V0plOU9OMWhrNTRrcGV1czhVX2k5bjVzdF9wM1dGU2RaNnNtN1gzekFzcDlwOFNpdDJmaFVaYlhOLUxUQ3NBMmk2dFhzcVpQdF9QR19IWUVXSGpNRXl3cDBWcUJQWHRqb2gwMlBOZXdTMmh5NEQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796721250782-0",
-    "title": "Nadal, Djokovic, Murray... Who would have qualified for a 2006 Next Gen ATP Finals?",
-    "summary": "Nadal, Djokovic, Murray... Who would have qualified for a 2006 Next Gen ATP Finals?. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-07T11:14:01.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTdmN2U2ZDRCWVJ5Uk5xYUJlamJIemZZRlE3NEdyR1BMWi01anlRRGF5aC14elV6WXhOSjhGTDRwYTNVR0JBeWRIOGpTS2tXdXNVZE5WeklqYWtnUDJHaGhuUHNyS281SDFHUmdDRGk5MG1KYjhhMXA3VEo5eWF1aFhFamxiX3JwX1R4eVpKTnV6WWNaSHZWSlE2Z0JwTFM3eUVEVQ?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
