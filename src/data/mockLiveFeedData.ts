@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798257604588-0",
+    "title": "Draper announces update on recovery, schedule to start 2027",
+    "summary": "Draper announces update on recovery, schedule to start 2027. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-25T02:47:51.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kSE5PbGNad1BNWEsxTDFyTThVMjJIa0pUYURuQzBhSWIwN09EZUFicEVTWF93Q0dlZGNfZks5X2xhemp1SFVhWXZFd2podWpIc2NqSDZzU0Jyd2JqdWg0WHBtNlBUb2I3em9tZGplZWlQX19Ubjlv?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798171303116-2",
     "title": "Fonseca withdraws from Brisbane, provides update on recovery",
     "summary": "Fonseca withdraws from Brisbane, provides update on recovery. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-08T02:40:05.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGFSWUVHeTd5cUFoOXlJYThjQ215a1RRWjVVNkoxYW9TMUpyaThPdU1xYTBzVWRMWG1zRy1zYWhZb1FxRFFzSEEyWWdJQjZZcFJ5ajdNaTJYeU5pQnd5ek5ROGQyX2JYdzZDQ3FKTTBURVpaS1J3V21NVlcyMmRfWFN3?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796770380725-6",
-    "title": "Landaluce taking Nadal's lessons into his own breakthrough: 'I want to do it now'",
-    "summary": "Landaluce taking Nadal's lessons into his own breakthrough: 'I want to do it now'. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-11-25T08:00:00.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ETzBGOS1nemxGWXQtTDRoNXo1MEZDZU5IejhXV3B0VnRBb3hsVFdfMzFqX1JHUnh5UkxRR2xZTVF3MTNqcGpSQXFUbkg5ZGNCY291YXBicldrdTB1NXJWSjF2cmxjNzdWWEtLZGY1RFNjZw?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
