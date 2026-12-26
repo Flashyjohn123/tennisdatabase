@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798319730103-3",
+    "title": "Sinner on his foundation: 'I can't wait to see what we will do next'",
+    "summary": "Sinner on his foundation: 'I can't wait to see what we will do next'. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-26T18:11:29.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sa1VxdGN0dWRaeTc5dzRjSlFNQl9UVENKRWJiMUxkTWZDMWp5S1kwOWk5Z3Q3TjczaEFGZGg2dXBEUzhiQWlJV0psR3RhVUp0cXMySmxHdWVJa2MzMldPUzUwVEllZU1tR1NoZUd3dlRYOWlvczdVTzdCSE0?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798257604588-0",
     "title": "Draper announces update on recovery, schedule to start 2027",
     "summary": "Draper announces update on recovery, schedule to start 2027. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-09T18:54:35.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUdtRmNkN0R5QXZkZ25EQXlpOXR6M1F0ZWZaQlJpaG1QYm52cmsyMWdndVI2bDZwWWVLNTMyQ1FhSmVkUGthcTN4U2tmaUdHMWVLZkM3dUFuUGpva3JDUS05cGpkNElyVTJWZl8tSEY2TlFZbkdVQ3dNVFRodWlaZktiWUgtY0t6cXB5TGtfVkN2dlFzMU1QUWZueTUyUQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796770380725-1",
-    "title": "Rottgering, 19, turns pro and immediately wins first Challenger title",
-    "summary": "Rottgering, 19, turns pro and immediately wins first Challenger title. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-08T02:40:05.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGFSWUVHeTd5cUFoOXlJYThjQ215a1RRWjVVNkoxYW9TMUpyaThPdU1xYTBzVWRMWG1zRy1zYWhZb1FxRFFzSEEyWWdJQjZZcFJ5ajdNaTJYeU5pQnd5ek5ROGQyX2JYdzZDQ3FKTTBURVpaS1J3V21NVlcyMmRfWFN3?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
