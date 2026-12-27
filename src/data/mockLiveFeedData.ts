@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798342985942-9",
+    "title": "Coach Esparcia on Landaluce: 'I really value his ambition'",
+    "summary": "Coach Esparcia on Landaluce: 'I really value his ambition'. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-13T08:00:00.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEdrSkl2WXZnNFlUU2NSc1hIU2IzZlA4dGRzVTZQdk5xeVliRHcyNWdTTUZ5dnR2QllBU0RrUEZHUFpYV0xPYWJEb3lfaERCVGhkckhDYjVJRHo3R3hVcXZWYUdyb3J3alVTSE9YWm9ySURWYm1jTG9IdEI0X2NXaFg1VzNqT1hfRE04Mg?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798319730103-3",
     "title": "Sinner on his foundation: 'I can't wait to see what we will do next'",
     "summary": "Sinner on his foundation: 'I can't wait to see what we will do next'. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-09T14:03:20.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHlxWHlIQlZhMmt2cDJlLUFnR0NsV0RJMUFOYUxYMWNWMDNNQ1pUQWQ2OHZEOWJhWGx1YkVNdGl5SGJmY04yZkZZZkdjQzlFOVFCRjJ2bVk3R01Na2lLeTFHOElrWXFlVzF3Mi1mUGRXNTZFbVhuRzMtVGlzZmY3V21teXhWUG5k?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796868141181-6",
-    "title": "Kouame saves 8 MPs to earn thrilling win in Next Gen opener",
-    "summary": "Kouame saves 8 MPs to earn thrilling win in Next Gen opener. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-09T18:54:35.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUdtRmNkN0R5QXZkZ25EQXlpOXR6M1F0ZWZaQlJpaG1QYm52cmsyMWdndVI2bDZwWWVLNTMyQ1FhSmVkUGthcTN4U2tmaUdHMWVLZkM3dUFuUGpva3JDUS05cGpkNElyVTJWZl8tSEY2TlFZbkdVQ3dNVFRodWlaZktiWUgtY0t6cXB5TGtfVkN2dlFzMU1QUWZueTUyUQ?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
