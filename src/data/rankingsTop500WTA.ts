@@ -8653,7 +8653,7 @@ export const RANKINGS_TOP_500_WTA: PlayerRankSummary[] = [
     "country": "Netherlands",
     "countryCode": "NED",
     "flag": "🇳🇱",
-    "age": 20,
+    "age": 21,
     "points": 116,
     "tournamentsPlayed": 21,
     "winPercentage": 55.5,
