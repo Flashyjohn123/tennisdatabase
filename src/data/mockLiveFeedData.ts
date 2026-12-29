@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798585076938-0",
+    "title": "10 storylines to watch in 2027: Part 1",
+    "summary": "10 storylines to watch in 2027: Part 1. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-28T16:29:55.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5abDdvaE5LRklLRmNiT2tJQnVueXloOWhWSEExdnBGS1FIX0kwb2VqajVQR3o4T3BybGFoRzQwMldCNVpOS2hCTnJCTS1GZWhuOGMtRVhBRWttRW1jSzV4Q042Wi04UXBBaGpkajBKMGs4cHlwaTNaVg?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798553985839-6",
     "title": "Nishikori, Monfils wave goodbye in 2026: Best of 2026 Retirements",
     "summary": "Nishikori, Monfils wave goodbye in 2026: Best of 2026 Retirements. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-09T10:39:08.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45bTd1WjJqdWlGRFR5aGhMMmt2OS1sVjY2S01uLXpSYTNGbHdVU2hGTW1MVVBHRDJNRGt2N21LTGEtQ2VnSndEbjdfTG4yX2VEcm1rdlVyUGNETThqdUNwdXMwcWdncWRTYll6WWJXcFU?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796939008608-7",
-    "title": "Kumstat books SF spot at Next Gen ATP Finals",
-    "summary": "Kumstat books SF spot at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-10T16:07:06.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdEVJZlhfSjZOR191SkYyWVBXWE5RcVdaSDU2a1dyWTdSSG1ZaXluaUwxNHA5MlBqMUpHRVdnN1MtNy1wUGRTOHl2ZFhOTF9ORFphY2dSVWNmNnc2dG5Nd0VUeWxNQ2d6TWxJeG1wQzkycmpRaW1nZTNaTHV5eFVWcmVmN0lvWkVGdHJZR20zQXhwaWlEeDdNQzNWdVI?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
