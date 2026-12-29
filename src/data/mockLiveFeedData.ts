@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798507438131-2",
+    "title": "United Cup 2027: Groups, Dates, History & All You Need To Know",
+    "summary": "United Cup 2027: Groups, Dates, History & All You Need To Know. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-28T03:48:01.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CcmVuLUZNWktYQUJDUDU0NTYwYUNKaWVpRWhtLWxVZzR4Tno0eHN3d2xWMWgyaUVnczFrSU9neVlabzZ2bUVQSXJSNVhIa2xJbEVoSTdDYnlrekV3STJvTVNMRzJ2RldidzluUWVvNHVyWTdJeXBKNw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798507438131-9",
+    "title": "Nadal, Djokovic, Murray... Who would have qualified for a 2006 Next Gen ATP Finals?",
+    "summary": "Nadal, Djokovic, Murray... Who would have qualified for a 2006 Next Gen ATP Finals?. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-07T08:00:00.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTdmN2U2ZDRCWVJ5Uk5xYUJlamJIemZZRlE3NEdyR1BMWi01anlRRGF5aC14elV6WXhOSjhGTDRwYTNVR0JBeWRIOGpTS2tXdXNVZE5WeklqYWtnUDJHaGhuUHNyS281SDFHUmdDRGk5MG1KYjhhMXA3VEo5eWF1aFhFamxiX3JwX1R4eVpKTnV6WWNaSHZWSlE2Z0JwTFM3eUVEVQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798342985942-9",
     "title": "Coach Esparcia on Landaluce: 'I really value his ambition'",
     "summary": "Coach Esparcia on Landaluce: 'I really value his ambition'. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-09T20:06:37.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKbDB3SnZSeXJKcmFGdnNtODIwTlhkVDdRUmlNdmkzZ0g1aFgzc0YxZEczWV90MlA5S0ZrZzlGWmQ5czhwWUlyc3FZTkN2S1JIQzdjWWV6TDFxLXFkaVNwZGNmZXRYLUNDcEhtQlhXRjdaY3VzRWc?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796868141181-4",
-    "title": "What is the Next Gen ATP Finals schedule?",
-    "summary": "What is the Next Gen ATP Finals schedule?. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-09T20:35:05.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CRV95NEp0MFJ0VlN4SVc1X2d0MWVfRUFualN3NkE5clpXbTF1UFRFUEo0aW43X3BJWk1Wc1BHWU9wME0tTWtUc3VkaWJ0ZTQ1SFJvWm5rTWhQbTFEdzJKOGZVNDMtTGdiQ2JXb0NvOGl1R1k?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796868141181-5",
-    "title": "Kumstat & Sakamoto set for blast-from-the-past reunion in Reggio Calabria",
-    "summary": "Kumstat & Sakamoto set for blast-from-the-past reunion in Reggio Calabria. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-09T14:03:20.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHlxWHlIQlZhMmt2cDJlLUFnR0NsV0RJMUFOYUxYMWNWMDNNQ1pUQWQ2OHZEOWJhWGx1YkVNdGl5SGJmY04yZkZZZkdjQzlFOVFCRjJ2bVk3R01Na2lLeTFHOElrWXFlVzF3Mi1mUGRXNTZFbVhuRzMtVGlzZmY3V21teXhWUG5k?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
