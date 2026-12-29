@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798553985839-6",
+    "title": "Nishikori, Monfils wave goodbye in 2026: Best of 2026 Retirements",
+    "summary": "Nishikori, Monfils wave goodbye in 2026: Best of 2026 Retirements. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-24T16:08:43.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tQjR0SmVGTFB5c2pFZDdKSWdLR0tPVnZ6V3JpcXVwWU9ZMXk3ZEhpMVZzU3o0dm00MVBYLTNuSGhZSEx4NS1iV2Mzdnp2d24yMnlpNkJld1M1UTJQeHkyUzdzZFVLcnpJTjZXRXZuYko?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798507438131-2",
     "title": "United Cup 2027: Groups, Dates, History & All You Need To Know",
     "summary": "United Cup 2027: Groups, Dates, History & All You Need To Know. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-10T16:07:06.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdEVJZlhfSjZOR191SkYyWVBXWE5RcVdaSDU2a1dyWTdSSG1ZaXluaUwxNHA5MlBqMUpHRVdnN1MtNy1wUGRTOHl2ZFhOTF9ORFphY2dSVWNmNnc2dG5Nd0VUeWxNQ2d6TWxJeG1wQzkycmpRaW1nZTNaTHV5eFVWcmVmN0lvWkVGdHJZR20zQXhwaWlEeDdNQzNWdVI?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796868141181-3",
-    "title": "ATP Board agrees doubles reforms from 2028",
-    "summary": "ATP Board agrees doubles reforms from 2028. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-09T20:06:37.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKbDB3SnZSeXJKcmFGdnNtODIwTlhkVDdRUmlNdmkzZ0g1aFgzc0YxZEczWV90MlA5S0ZrZzlGWmQ5czhwWUlyc3FZTkN2S1JIQzdjWWV6TDFxLXFkaVNwZGNmZXRYLUNDcEhtQlhXRjdaY3VzRWc?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
