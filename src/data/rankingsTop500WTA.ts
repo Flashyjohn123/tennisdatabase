@@ -2659,7 +2659,7 @@ export const RANKINGS_TOP_500_WTA: PlayerRankSummary[] = [
     "country": "Slovenia",
     "countryCode": "SLO",
     "flag": "🇸🇮",
-    "age": 26,
+    "age": 27,
     "points": 531,
     "tournamentsPlayed": 26,
     "winPercentage": 72.4,

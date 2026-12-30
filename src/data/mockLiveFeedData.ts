@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798604709862-1",
+    "title": "Kouame, Dietrich among five Challenger player storylines from 2026",
+    "summary": "Kouame, Dietrich among five Challenger player storylines from 2026. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-28T18:34:55.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SRUhOaktiZXY5MFBOeHROMmJkSmpNMFJ0bExfdkhZdHdVYTF2OWZvbS1Qdml4RUdZSjhKU3NKeDlyX3MwTkljWUd3TnlZR0JwTWJMbUgxMkllaGcxTGZYdS1ZWDI3Q2Z3ZlJOdFRhaHBtbXpiaS1LWnF3?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798585076938-0",
     "title": "10 storylines to watch in 2027: Part 1",
     "summary": "10 storylines to watch in 2027: Part 1. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-07T16:02:08.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEUHhISjY3UVRjWWtlWXEyQlN0emN0LUxOYzQ3eTRySC1WbWc1cjZTQ1BoeVFEMmpuc1V4TzJRUXJDaHFpaUp6X0FFTEVFOEtad00wWGdhQnJMbnl3LWlWSEpvWFVJdzR2U1hkOHRSQXdPZFF4TjFCMzkwcw?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796939008608-6",
-    "title": "Zverev, Alcaraz headline Australian Open field; Who else is on the entry list?",
-    "summary": "Zverev, Alcaraz headline Australian Open field; Who else is on the entry list?. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-09T10:39:08.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45bTd1WjJqdWlGRFR5aGhMMmt2OS1sVjY2S01uLXpSYTNGbHdVU2hGTW1MVVBHRDJNRGt2N21LTGEtQ2VnSndEbjdfTG4yX2VEcm1rdlVyUGNETThqdUNwdXMwcWdncWRTYll6WWJXcFU?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
