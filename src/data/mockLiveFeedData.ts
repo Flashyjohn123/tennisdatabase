@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798637336185-2",
+    "title": "De Minaur looks forward to Brisbane return, hopes for ‘best year yet’",
+    "summary": "De Minaur looks forward to Brisbane return, hopes for ‘best year yet’. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-28T17:00:08.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KSlh4OEJvNGZmYWNDbkV5dFVkY1BIUFd3V1hjWndqSkczRnpyQV9wR2VUeXdfcHMzZ3hSbm5MdTZmTWd6NUVLdWlDbnpwQzJiSkREdmcwYWhxSW44UGgxaE5BLTJrUzZQSnEwZF9QWQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798637336185-8",
+    "title": "ATP Fantasy is back for 2027! Everything you need to know...",
+    "summary": "ATP Fantasy is back for 2027! Everything you need to know.... Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-28T18:19:55.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JN3Z0T2VBMl9RcjVMaTFPQ2o1c3d4cVlibWNXdW1aOWZGbFllVEhEVkg3TlR5bEJQVTdwOFlCR0h0X3ZxTXZIOUFWNG1oemM5bTlMdzdwd1ZFTlhDTWYtZ0E4b1d3QQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798604709862-1",
     "title": "Kouame, Dietrich among five Challenger player storylines from 2026",
     "summary": "Kouame, Dietrich among five Challenger player storylines from 2026. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-09T22:04:01.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nS1ZVa1pPZkxKU1JNcjgwaWRiRkZLd2NxMmFXRGlpWEhra3Vzb3liWXFJekdhaXpnMEJtdG5SSWFlWkI1bURnVjNCV1lIM1JBdW01VUh3Q0tsNFVQWjRTTGhZTzlMVnBnQzQxYzNEUlRsUQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796939008608-2",
-    "title": "17-year-old Kouame & top seed Landaluce headline Day 1 in Reggio Calabria",
-    "summary": "17-year-old Kouame & top seed Landaluce headline Day 1 in Reggio Calabria. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-08T18:03:20.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWNSdk9CSF92Yk91OXJpVnNuSG13MHRUSTRuYU1BTHBVV2c5T1QxdWU3X1NCZW9udEFVQ3dzaENpTTJYMlRiQ1hZVGdFTGw2VVBmb1AzQk9tVXJ1d3ZvSHE2WmVDVWlVN2daZlhaVzVjbDlSZnhNNHlLUWNPd1JNSXpfaTd3OUdRbHJZX2ZOUXV4V2lmR0Nmc25IdTBtN1VzcGwzRmdxSHY?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796939008608-5",
-    "title": "Landaluce, Kouame & #NextGenATP stars pose for official photo",
-    "summary": "Landaluce, Kouame & #NextGenATP stars pose for official photo. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-07T16:02:08.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEUHhISjY3UVRjWWtlWXEyQlN0emN0LUxOYzQ3eTRySC1WbWc1cjZTQ1BoeVFEMmpuc1V4TzJRUXJDaHFpaUp6X0FFTEVFOEtad00wWGdhQnJMbnl3LWlWSEpvWFVJdzR2U1hkOHRSQXdPZFF4TjFCMzkwcw?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
