@@ -4,6 +4,54 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798758005320-1",
+    "title": "Meet Jordan Lee, junior Wimbledon champ: 'I feel like I belong'",
+    "summary": "Meet Jordan Lee, junior Wimbledon champ: 'I feel like I belong'. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-29T22:42:52.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sODlodG4yMzJiVHFtQnVVV1pZcTR0VF9qdnBHdnNlb25vZ21zUTRhOFpZcFY4WVVQTkVDSFpjd2k0UnRPa0dkRjcxUXRwekZXTWZZZHZlVFFwemxhX2pNY2xfVW9LVU12SkVycWRTLVRQZw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798758005320-3",
+    "title": "Photos: Auger-Aliassime, Hurkacz & more begin United Cup prep",
+    "summary": "Photos: Auger-Aliassime, Hurkacz & more begin United Cup prep. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-29T16:24:56.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41ZEtaVzVwcWw2NlBKaDg1c3F4VDdlTDI2RFZ4QzlvTi10YlhSMDljWEVPRWlrcDByb1FJRkFnWG91MTBDRFpyQ01YeGR5NTRsc2gyWV9GQmNmVlI5cVFHc1JybXp5SVhSYzEw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798758005320-4",
+    "title": "Skupski marries longtime partner Prevost",
+    "summary": "Skupski marries longtime partner Prevost. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-28T15:44:55.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IRXQ4MFhSRTVwTE84M2VYUVBDMlI3S0NVVk5PaFZhaU9MUXUzUXBLMk5QUFVxamZPS2RGUDNyM3Y4X3poZm9iVW93U1l0bzFrT29raHVudm8zajZ1WjZSOWdCMjlPdnVnd3MtSUhn?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798724633801-0",
     "title": "Shelton, Fils, Cobolli among ATP stars to watch at United Cup: Scouting Report",
     "summary": "Shelton, Fils, Cobolli among ATP stars to watch at United Cup: Scouting Report. Full real-time coverage direct from ATP Tour.",
@@ -748,54 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-11T23:50:43.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNTlXYUU4NEZ2Uk5UZFZObENEZkFVcXdSVmdMcEJxUTFYVnFudThoWW44bTJQMEZBUFQweFVWUWlzeTR4RC1NY1hWUGZUdHpiUFJiY0ZjdGtYd1lqVFVLUWdxdnNlNjhybHBPWEhkUjhINkp6UTVtdnZSOUlvWmY4ZVhNSFdGb20wbWIzRmxKanRwaUxEOU9GcS01SmJzQQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1797066031393-5",
-    "title": "Kumstat makes Next Gen ATP Finals history",
-    "summary": "Kumstat makes Next Gen ATP Finals history. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-11T17:16:57.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ2RsTW9HQ0JVTkRzaFY1VXdFZlJJWFB3NzltWm5ldllfMGdRZjBhVkJQMHo0VUtrTFpUSjNMU3dqNDE4ek4xb0YtbUloTFpackE2a1BMemZkcFo4enlQUjJ3eDZoZ2thaVhHOFBnMTI1WkpWMzdYUmdPaTdlQVIyOW9OZGJlbUlPTHd4RzFnaVZlLXJlcXJ4U1F3?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1797066031393-6",
-    "title": "Sakamoto downs Kouame, qualifies for SFs at Next Gen ATP Finals",
-    "summary": "Sakamoto downs Kouame, qualifies for SFs at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-11T18:59:51.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWgzTHNnUmg3VEg0YWpPY25TYVk3VVNwZ1hrVEYtdkhJX3VoM2dVVzdWWnNrblNJTWNLOEhjQ0VnYXVOVnRsbXRRRGoyODVfNG1pYWlZR3dpajhHczNEeTZwWXE1TFZCQkNFdVlBTlVzLW1QcHpsMWF3dVloQmJHVXFCc2o0UQ?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796994111861-7",
-    "title": "Landaluce & Kouame seek SF qualification at Next Gen ATP Finals",
-    "summary": "Landaluce & Kouame seek SF qualification at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-09T23:25:57.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHhKWEkwWjBSVTYyZExzc3plMTREdEN6MVlJc3ExVnFxN0k0ZVpxQ0xyUmhYNmtVU3hGOGFLejU1dEpuU3dtOGNTVExmVmlMMWNvSy1PYmFPdjRhdHZLYjA0djVmSUN6R2FCSW44WW5COExiRnltcmJ1UU9Ta1BEV1dXcU9MYlN4c3lKekhRVHUyNVJRdG4yV2lYc2lyTk5TWk1tQw?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
