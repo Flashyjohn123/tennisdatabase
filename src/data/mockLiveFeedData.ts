@@ -4,6 +4,54 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798724633801-0",
+    "title": "Shelton, Fils, Cobolli among ATP stars to watch at United Cup: Scouting Report",
+    "summary": "Shelton, Fils, Cobolli among ATP stars to watch at United Cup: Scouting Report. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-30T22:44:56.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CdFBwLTVmTjhyU1I1WmFBZGMxVGlIN1UtRjBPc3VxM1RDRlBUZDFEY1JaenY4NmV5ZjN1UGl1UC1rUFZBRHpITDkyQjUya0VWNmJsNm5tWmhpSjNrVUhwRDZGSHhWU2pnU2Z1NWZIMFg?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798724633801-3",
+    "title": "How Zverev can strengthen World No. 1 grip; Where do Sinner & Alcaraz stand?",
+    "summary": "How Zverev can strengthen World No. 1 grip; Where do Sinner & Alcaraz stand?. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-29T16:22:54.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOckV5N2JXb2Z5LTlvMmdhMTF1b3BmWjluN2pHU0lfX1BCTlJubE5KLXAwVTUtWFYyMzdjd3pTd01UMmVnSm5nM1FKaFJjbzlrN1d3Y1NTRllZRm5oSndiOE9PYVUtTWx6RTZVNWdaa3BDT1F0ZDRuUEJYU09WM1F3ZEFpb2p0YW8?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798724633801-5",
+    "title": "Polish plan for United Cup title defence: Fun first, and the return of a flamingo",
+    "summary": "Polish plan for United Cup title defence: Fun first, and the return of a flamingo. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-31T09:33:45.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1USkhwRkxOb1dXZ0VzZlFrdTY0dU5wWEdIYWdIaFZ6cWIxczF4Ml94QW9EazVhb1loajhxTFYxUnFtMWlaNkxaVlMyUzNqTkQybXZlU1ljUUV4bjFKVnVFUHdIMTYtbGdaenY1M29ydml0cHM?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798637336185-2",
     "title": "De Minaur looks forward to Brisbane return, hopes for ‘best year yet’",
     "summary": "De Minaur looks forward to Brisbane return, hopes for ‘best year yet’. Full real-time coverage direct from ATP Tour.",
@@ -748,54 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-09T23:25:57.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHhKWEkwWjBSVTYyZExzc3plMTREdEN6MVlJc3ExVnFxN0k0ZVpxQ0xyUmhYNmtVU3hGOGFLejU1dEpuU3dtOGNTVExmVmlMMWNvSy1PYmFPdjRhdHZLYjA0djVmSUN6R2FCSW44WW5COExiRnltcmJ1UU9Ta1BEV1dXcU9MYlN4c3lKekhRVHUyNVJRdG4yV2lYc2lyTk5TWk1tQw?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796994111861-8",
-    "title": "Landaluce marches past Blanch into semis at Next Gen ATP Finals",
-    "summary": "Landaluce marches past Blanch into semis at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-11T00:07:56.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVNkcVpWUVhmdzc2OC1HWUtoQ2tDZEJLYTEwOHNkY25VblBQR1BydUFsTFE2NDE3VVBFN083UU1MLUhvMHFpd1dSQ3MyZjBsNUNlZFFwa01kdUNWcUxSMVVjbXFkcUNfa2dvNVRHdjNVSlZxbGhuazk4MVlHcXB5NFlEYk03TGdxM182ZEhTbHlIMTV6SGYzX2RyQW9DRVNs?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796939008608-0",
-    "title": "Landaluce, Blanch impress in opening Next Gen wins",
-    "summary": "Landaluce, Blanch impress in opening Next Gen wins. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-10T00:07:46.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc0NsVVlGLUNLazdNU1JoeXNFM2lnZ2xzNzl6bmlVUF9BdU80ZndQSi1wVlg3M1hjRmVvWUlXampWYjhLM3V3anhPa2UtMDNLSWlwUHZrcVFNMkUyazJOM1gxNW1YUkN6WThoMXVIT2t0QjQ2VWJYNXFWa2hDMGtGNXktazFncmtpcnVTNEtZQ2diZktkRWJkX0E2b3ZHSG9yd0E?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1796939008608-1",
-    "title": "What were the Next Gen ATP Finals results?",
-    "summary": "What were the Next Gen ATP Finals results?. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-09T22:04:01.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nS1ZVa1pPZkxKU1JNcjgwaWRiRkZLd2NxMmFXRGlpWEhra3Vzb3liWXFJekdhaXpnMEJtdG5SSWFlWkI1bURnVjNCV1lIM1JBdW01VUh3Q0tsNFVQWjRTTGhZTzlMVnBnQzQxYzNEUlRsUQ?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
