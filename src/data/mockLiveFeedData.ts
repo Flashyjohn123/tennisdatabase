@@ -4,6 +4,38 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798844679459-1",
+    "title": "Gauff, Shelton & fellow United Cup stars get stuck into Aussie summer!",
+    "summary": "Gauff, Shelton & fellow United Cup stars get stuck into Aussie summer!. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-31T09:39:40.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tMHBQZENDaVlrY2docTk4THI2cjlWOWpycUw4WlV6QUxyT3JsNm41UmJqNm1UVTZlSC1KenMxMnRFVzY3NS00S2dsNFY5TDh2VzdzZ2haUXo5WVhTTGFDZW43N0ZPSmFqQ2dqZXdkM3JJWEVKamJWWWYwRlo?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798844679459-2",
+    "title": "Who will World No. 1 Zverev, Medvedev face in Brisbane to start 2027?",
+    "summary": "Who will World No. 1 Zverev, Medvedev face in Brisbane to start 2027?. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2027-01-01T10:38:48.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tVXU0bUhjUW5QQjF1bE5QQXYxUVJXZkMtemNJUHptb0FlbXNteTVKSGJmU0lhdUM0SDBXenN2T2hELWM4a3JpUWt6YUV3QnpBS1hlNGFBRGpTM1ZKbDdyeUhobzlPa3EtSFlNdW4tQXVOSThXR2M2R2dPOUVpSWM?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798758005320-1",
     "title": "Meet Jordan Lee, junior Wimbledon champ: 'I feel like I belong'",
     "summary": "Meet Jordan Lee, junior Wimbledon champ: 'I feel like I belong'. Full real-time coverage direct from ATP Tour.",
@@ -764,38 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-13T19:18:45.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVkVoQVk1Ry0xR1FoSTIzWjVoVkNjTzlLYldPOW5JOC1zOWFlYi1DTW1CdUEzS19OSzBzZ3lLVkRMQkJ6bGxIRlJUQXg0d2RLRjQ4RjdoZ0tVN2FXNVdFM2V2NHJMUzhMSFpGaHpnWTA5Z2NLZ0hfTE1WUlFZOGFTaUV3cGI5dnhvcDBKM2o2cw?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1797133134917-0",
-    "title": "Landaluce plays Sakamoto; Kumstat faces Blanch in SFs at Next Gen ATP Finals",
-    "summary": "Landaluce plays Sakamoto; Kumstat faces Blanch in SFs at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-12T00:03:05.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUJxVXJlYlh2UzhSSldEUWhrMmJEUmlWYlZjLWQtbkd2c0dySm5lWXRLWUFsal91UGFURko3R2J4RUxOc0RaRWUxanpKWF8xREFrN3djTEF2R2pwcTVJYURxZ3duUVBSUjNQNEVwbkRiblh5M0N3TEV1bkMyYkp1c1JZS2hxME5iWHhMcENXZHhvYmVzVkZYY2tkZnhmQmVkSEZj?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1797133134918-9",
-    "title": "Blanch wins all-lefty thriller, seals SF spot at Next Gen ATP Finals",
-    "summary": "Blanch wins all-lefty thriller, seals SF spot at Next Gen ATP Finals. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-11T23:50:43.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNTlXYUU4NEZ2Uk5UZFZObENEZkFVcXdSVmdMcEJxUTFYVnFudThoWW44bTJQMEZBUFQweFVWUWlzeTR4RC1NY1hWUGZUdHpiUFJiY0ZjdGtYd1lqVFVLUWdxdnNlNjhybHBPWEhkUjhINkp6UTVtdnZSOUlvWmY4ZVhNSFdGb20wbWIzRmxKanRwaUxEOU9GcS01SmJzQQ?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
