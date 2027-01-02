@@ -4,6 +4,70 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798863595897-0",
+    "title": "Prizmic's stunning comeback helps Croatia win Perth opener",
+    "summary": "Prizmic's stunning comeback helps Croatia win Perth opener. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2027-01-01T22:16:52.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54Ukd6bThMTTlnaTFoYlRreE9qVG53dEtma0szcXYyMDgzaWV2TW9qX2ZUczJxNjhmcTc0Um9PZ09NZ2Fhc3hjejJabHVIWmdhQzBZZXlYQ1d5bkVWV3FNbUF0MmpHSFdtamdSLVpNdnpUX3VBdTliZVM4ak9ndw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798863595897-1",
+    "title": "Five ATP Challenger players to watch in 2027",
+    "summary": "Five ATP Challenger players to watch in 2027. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-31T14:40:07.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jSHU4WXRnZWlHVjl5ZHNtN0hBalR3ZXVSalFTclNrTkhkQm9IaV9uYzVXSzZJMVJaUkxvTUUtTlpYZU1jT3R1Y0kxZHN3N3J2bnpEN3ZYR1VNRHRsdTZ0T0R3a3EwS3ZrZFdtWmdtMV8yNU1hYWpoMg?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798863595897-4",
+    "title": "Raducanu makes impressive return at United Cup, defeats Parry to open Sydney play",
+    "summary": "Raducanu makes impressive return at United Cup, defeats Parry to open Sydney play. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2027-01-02T01:59:59.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSG9uWWswd2k4UE5kWTlTY0Q0MWw1XzhUSnJQbG50YUJDUWk1R0I4V1JBVS1JVmd3V29YaVFvcV9oUmNfSkdseTNmUXFEWGZMOGtpeXhheXFGNTNVV25mdlprZVRVZktIV3drRFQ0Zm8zQUxPcUxpUXlpRW8waXJfS3hpdw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
+    "id": "atp-live-1798863595897-5",
+    "title": "Sweet revenge! Switzerland beats Poland in United Cup final rematch",
+    "summary": "Sweet revenge! Switzerland beats Poland in United Cup final rematch. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2027-01-01T22:48:56.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lVV9tUGxhSDZVNTNYYTVxMzZGaEJHRlcza3NHYWNsTG53bjlmNEZ2SDVFTHRlck10ODU5ZDJrNW8yOW9SanEtXzBDQWlSSGpONm5CWWwxU2ZnQUxoc2pRY0htVzh5cVNsWEk2eUNjYU9WQ195QW1QbEJ5MGc0dw?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798844679459-1",
     "title": "Gauff, Shelton & fellow United Cup stars get stuck into Aussie summer!",
     "summary": "Gauff, Shelton & fellow United Cup stars get stuck into Aussie summer!. Full real-time coverage direct from ATP Tour.",
@@ -732,70 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-14T16:55:40.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BNDh0U0tvNWNReS1PZVlzUTFyOGs5c29YWDQ2Mmt4bGZTMlBFcVpqbWNVdGNrbkNtTXVVVFBxZ3FnckdLR0pVeS1mRGR2WExQYWw5WXNyYlB4TnZFX2tfYm1LYnBBV3FHYWpnSExB?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1797326107316-7",
-    "title": "Blanch: 'I am super proud we were able to finish the year this way'",
-    "summary": "Blanch: 'I am super proud we were able to finish the year this way'. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-13T19:35:16.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZVRhN0JzTVFGYXdjNXFpWTJ4X255eGM2MkJKQzFod1pOUmprV2g0YmZXVEJTbGU0eFl2VkNfNThLVHhSeTQ0cmUzR1JDRy1BN3JSNDZEbXNRNERDMkxJSmlfd01Od3BWMEdBcEtqNnc4b3ZZVlhhMTVQT3hpdlRyUnhkdUM?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1797194509957-1",
-    "title": "Landaluce, Blanch ready to battle for Next Gen glory: It all starts here",
-    "summary": "Landaluce, Blanch ready to battle for Next Gen glory: It all starts here. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-12T16:00:00.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQkduY2k1RFkydlFlczNjbnpVWmZkcG1QZW8tM3F2ZEgtWlZrbjROanB6OGNSam9QSG5sdE93MGs5aHF0Y0k2WGVHZnNnY24yajhsSUcxQW9RZGxRck9sY0ZhRXF3QnhFTTJQUFJudjZrU3lNWTl3VWNPd2R0eDBrLWJTdGZDeGNZTmpJY09uSlU?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1797194509957-3",
-    "title": "Kouame & Sakamoto battle for Next Gen ATP Finals SF qualification Friday",
-    "summary": "Kouame & Sakamoto battle for Next Gen ATP Finals SF qualification Friday. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-10T23:14:09.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaDVVdkkzWXNhT2ctTms5RkhIRHpJQ2tNZTY5TVEybkdYa2lrR3IzRXRkWkZSclBTdGNYQUNPOTRFOVFlUURDRm5kRjBXSDZ4MUdkQ0xEektSbjRha09xRDBkRHZiWHJ0dlp0MWRMVVBVY0NXZktPelI4SlRhWGl4c2R5eHdyZlJvUmRhdHEtVHBnUExaeEtUSFY4ano?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1797194509957-8",
-    "title": "Landaluce is next! Spaniard caps breakthrough 2026 with Next Gen trophy",
-    "summary": "Landaluce is next! Spaniard caps breakthrough 2026 with Next Gen trophy. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-13T19:18:45.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVkVoQVk1Ry0xR1FoSTIzWjVoVkNjTzlLYldPOW5JOC1zOWFlYi1DTW1CdUEzS19OSzBzZ3lLVkRMQkJ6bGxIRlJUQXg0d2RLRjQ4RjdoZ0tVN2FXNVdFM2V2NHJMUzhMSFpGaHpnWTA5Z2NLZ0hfTE1WUlFZOGFTaUV3cGI5dnhvcDBKM2o2cw?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
