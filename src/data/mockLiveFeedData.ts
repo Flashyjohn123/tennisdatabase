@@ -4,6 +4,22 @@ import { LiveFeedItem } from '../types/tennis';
 
 export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
   {
+    "id": "atp-live-1798894295043-2",
+    "title": "Jodar, Fils among those eyeing early-season climb in PIF ATP Rankings",
+    "summary": "Jodar, Fils among those eyeing early-season climb in PIF ATP Rankings. Full real-time coverage direct from ATP Tour.",
+    "category": "breaking",
+    "severity": "high",
+    "timestamp": "2026-12-30T22:44:56.000Z",
+    "source": "ATP Tour",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQk9rNEtzR2tJdktCcTlMb0IwbEM1YnV3aGRHeFF0R0ZLeU5Ob0cwWDlNWDQwenBpdmt4UGt2QUF3M1RQNnBtOTlOclF5YUxqVXl1NHRySmphZDRLSnlIWWtwbmdHWExsRFZWVU5kMWM2UXNCN0RzbnVXOEwzdVNvU0ItOHQ?oc=5",
+    "verified": true,
+    "tags": [
+      "ATP Tour",
+      "Live News",
+      "News Outlet"
+    ]
+  },
+  {
     "id": "atp-live-1798863595897-0",
     "title": "Prizmic's stunning comeback helps Croatia win Perth opener",
     "summary": "Prizmic's stunning comeback helps Croatia win Perth opener. Full real-time coverage direct from ATP Tour.",
@@ -780,22 +796,6 @@ export const MOCK_LIVE_FEED_ITEMS: LiveFeedItem[] = [
     "timestamp": "2026-12-13T17:59:26.000Z",
     "source": "ATP Tour",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUUNYQzhLSm1WWGwwcmEyeXRxaDI0d0l3SUNLOUZUeXRzb0Y5cXF6Z3h5cjNQT1NndUtzbU5PcGl6bHRIMGdhU3ZuTHBMT01zREQyOHpueUl5NWNqSDNqbTdVR2paY2xDSF9zTURROS1tT2taT0dka01vUHZVNUFCMkJCN3Brejc0V3E4?oc=5",
-    "verified": true,
-    "tags": [
-      "ATP Tour",
-      "Live News",
-      "News Outlet"
-    ]
-  },
-  {
-    "id": "atp-live-1797326107316-6",
-    "title": "Vote for Hot Shot of the Year: Unbelievable angles, around-the-net brilliance & epic tweeners",
-    "summary": "Vote for Hot Shot of the Year: Unbelievable angles, around-the-net brilliance & epic tweeners. Full real-time coverage direct from ATP Tour.",
-    "category": "breaking",
-    "severity": "high",
-    "timestamp": "2026-12-14T16:55:40.000Z",
-    "source": "ATP Tour",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BNDh0U0tvNWNReS1PZVlzUTFyOGs5c29YWDQ2Mmt4bGZTMlBFcVpqbWNVdGNrbkNtTXVVVFBxZ3FnckdLR0pVeS1mRGR2WExQYWw5WXNyYlB4TnZFX2tfYm1LYnBBV3FHYWpnSExB?oc=5",
     "verified": true,
     "tags": [
       "ATP Tour",
